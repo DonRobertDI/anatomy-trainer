@@ -1,0 +1,5 @@
+{
+  "name": "Anatomy Trainer Instructor Dashboard",
+  "description": "Instructor dashboard for Anatomy Trainer AR learning aid. Manage classes, quizzes, and grade student submissions.",
+  "requestFramePermissions": []
+}

@@ -1,0 +1,6 @@
+What is the main function of the stomach?|The stomach mixes food with acid and enzymes to start digestion and break food down.|digestion,acid,enzymes,mix food
+What is stomach acid for?|It helps digest food and kills many germs that enter with food.|acid,digest,germs
+What is a common cause of stomach pain?|It can be caused by indigestion, gas, irritation, infection, or too much acid.|stomach pain,indigestion,gas,acid
+What is an ulcer?|An ulcer is a sore in the stomach lining that can cause burning pain.|ulcer,sore,lining,burning
+Why do people feel nauseous?|Nausea can happen due to irritation, infection, motion, stress, or certain foods or medicines.|nausea,vomiting,irritation,infection,stress
+What nursing checks relate to stomach issues?|Ask about pain, nausea or vomiting, appetite, hydration, and watch for signs of bleeding.|nursing,pain,vomiting,hydration,bleeding

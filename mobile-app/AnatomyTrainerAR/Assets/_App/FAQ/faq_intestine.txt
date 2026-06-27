@@ -1,0 +1,6 @@
+What is the main function of the intestines?|The intestines absorb nutrients and water and move waste toward elimination.|absorb,nutrients,water,waste
+What is the difference between the small and large intestine?|The small intestine absorbs most nutrients; the large intestine absorbs water and forms stool.|small intestine,large intestine,nutrients,water,stool
+What causes diarrhea?|Diarrhea can be caused by infection, food intolerance, stress, or some medications.|diarrhea,loose stool,infection,intolerance,medications
+What causes constipation?|Low fiber, not enough water, lack of movement, stress, or certain medicines can cause constipation.|constipation,fiber,water,movement,medications
+What is peristalsis?|Peristalsis is the wave-like muscle movement that pushes food through the digestive tract.|peristalsis,wave,movement,digestion
+What nursing checks relate to bowel function?|Monitor bowel movement frequency, stool type, abdominal pain or bloating, and hydration.|bowel movement,stool,bloating,hydration

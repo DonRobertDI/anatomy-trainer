@@ -1,0 +1,61 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 12cbbbac66a06ee4396f5d5dd7a7b3fc, type: 3}
+  m_Name: FAQ_Kidney
+  m_EditorClassIdentifier: 
+  organId: kidney
+  items:
+  - question: What is the main function of the kidneys?
+    answer: Kidneys filter waste and extra water from the blood to make urine.
+    keywords:
+    - filter
+    - waste
+    - urine
+    - water
+  - question: How do kidneys help control blood pressure?
+    answer: They balance fluid and release hormones that help regulate blood pressure.
+    keywords:
+    - blood pressure
+    - fluid balance
+    - hormones
+  - question: What is urine made of?
+    answer: Urine is mostly water plus waste products and extra salts filtered from
+      the blood.
+    keywords:
+    - urine
+    - waste
+    - salts
+    - water
+  - question: Why is hydration important for kidneys?
+    answer: Enough water helps kidneys filter waste properly and prevents urine from
+      becoming too concentrated.
+    keywords:
+    - hydration
+    - water
+    - filtering
+  - question: What are signs of kidney problems?
+    answer: Swelling, changes in urination, foamy urine, fatigue, or high blood pressure.
+    keywords:
+    - swelling
+    - urination
+    - foamy
+    - fatigue
+    - high bp
+  - question: What nursing assessments relate to kidneys?
+    answer: Monitor intake and output (I&O), urine color, swelling, blood pressure,
+      and hydration status.
+    keywords:
+    - i&o
+    - urine
+    - edema
+    - bp
+    - hydration

@@ -1,0 +1,100 @@
+{
+  "entities": {
+    "User": {
+      "title": "User",
+      "description": "User profile and role data",
+      "type": "object",
+      "properties": {
+        "firstName": { "type": "string" },
+        "lastName": { "type": "string" },
+        "email": { "type": "string", "format": "email" },
+        "role": { "type": "string", "enum": ["instructor", "student"] },
+        "createdAt": { "type": "string", "format": "date-time" }
+      },
+      "required": ["firstName", "lastName", "email", "role"]
+    },
+    "Class": {
+      "title": "Class",
+      "description": "Class information and instructor ownership",
+      "type": "object",
+      "properties": {
+        "name": { "type": "string" },
+        "code": { "type": "string" },
+        "instructorId": { "type": "string" },
+        "createdAt": { "type": "string", "format": "date-time" },
+        "studentCount": { "type": "integer" },
+        "quizCount": { "type": "integer" }
+      },
+      "required": ["name", "code", "instructorId"]
+    },
+    "Quiz": {
+      "title": "Quiz",
+      "description": "Quiz metadata and settings",
+      "type": "object",
+      "properties": {
+        "classId": { "type": "string" },
+        "title": { "type": "string" },
+        "description": { "type": "string" },
+        "isTimed": { "type": "boolean" },
+        "duration": { "type": "integer" },
+        "status": { "type": "string", "enum": ["draft", "published", "closed"] },
+        "createdAt": { "type": "string", "format": "date-time" }
+      },
+      "required": ["classId", "title", "status"]
+    },
+    "Question": {
+      "title": "Question",
+      "description": "Quiz question details",
+      "type": "object",
+      "properties": {
+        "type": { "type": "string", "enum": ["mcq", "tf", "case_study"] },
+        "text": { "type": "string" },
+        "options": { "type": "array", "items": { "type": "string" } },
+        "correctAnswer": { "type": "string" },
+        "caseTitle": { "type": "string" },
+        "scenario": { "type": "string" },
+        "prompt": { "type": "string" },
+        "manuallyGraded": { "type": "boolean" },
+        "order": { "type": "integer" }
+      },
+      "required": ["type"]
+    },
+    "Submission": {
+      "title": "Submission",
+      "description": "Student quiz submission",
+      "type": "object",
+      "properties": {
+        "quizId": { "type": "string" },
+        "studentId": { "type": "string" },
+        "studentName": { "type": "string" },
+        "status": { "type": "string", "enum": ["pending", "graded", "reviewed"] },
+        "score": { "type": "number" },
+        "totalPossible": { "type": "number" },
+        "submittedAt": { "type": "string", "format": "date-time" },
+        "answers": { "type": "array" }
+      },
+      "required": ["quizId", "studentId", "status"]
+    },
+    "Enrollment": {
+      "title": "Enrollment",
+      "description": "Student enrollment in a class",
+      "type": "object",
+      "properties": {
+        "classId": { "type": "string" },
+        "studentId": { "type": "string" },
+        "studentName": { "type": "string" },
+        "studentEmail": { "type": "string" },
+        "joinedAt": { "type": "string", "format": "date-time" }
+      },
+      "required": ["classId", "studentId"]
+    }
+  },
+  "firestore": {
+    "/users/{userId}": { "schema": "User", "description": "User profiles" },
+    "/classes/{classId}": { "schema": "Class", "description": "Classes created by instructors" },
+    "/classes/{classId}/quizzes/{quizId}": { "schema": "Quiz", "description": "Quizzes for a class" },
+    "/classes/{classId}/quizzes/{quizId}/questions/{questionId}": { "schema": "Question", "description": "Questions in a quiz" },
+    "/submissions/{submissionId}": { "schema": "Submission", "description": "Student submissions" },
+    "/enrollments/{enrollmentId}": { "schema": "Enrollment", "description": "Class enrollments" }
+  }
+}

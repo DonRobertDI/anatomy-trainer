@@ -1,0 +1,55 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1045 &1
+EditorBuildSettings:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Scenes:
+  - enabled: 1
+    path: Assets/_App/Scenes/BootScene.unity
+    guid: 8d3fa28031accbb449d4d9ad53819468
+  - enabled: 1
+    path: Assets/_App/Scenes/DashboardScene.unity
+    guid: 814393eac868c5d4c9aa412f5bd4b6c9
+  - enabled: 1
+    path: Assets/_App/Scenes/MainAR.unity
+    guid: ada7196b3759fc24588472e5e28c2d1f
+  - enabled: 1
+    path: Assets/_App/Scenes/StudyScene.unity
+    guid: 2cc868e544347964db59e36c6f5513ef
+  - enabled: 1
+    path: Assets/_App/Scenes/QuizScene.unity
+    guid: 005fcf0db81ff784c826e01b7ec0d3ec
+  - enabled: 1
+    path: Assets/_App/Scenes/ChatScene.unity
+    guid: e53e78c711ca87e4494e2a87ffda4f55
+  - enabled: 1
+    path: Assets/_App/Scenes/ProgressScene.unity
+    guid: a58115f38765af14097b80ed206a64e9
+  - enabled: 1
+    path: Assets/_App/Scenes/SettingsScene.unity
+    guid: 329249a5b1a4dc14c9cccebccb8a33d2
+  - enabled: 1
+    path: Assets/_App/Scenes/LoginScene.unity
+    guid: d68f3c359cd6181499c3be16e8b08a21
+  - enabled: 1
+    path: Assets/_App/Scenes/SignUpScene.unity
+    guid: 9ba094c1da295f84fbff88dd9c8d1608
+  - enabled: 1
+    path: Assets/_App/Scenes/QuizScene_new.unity
+    guid: d1f0a10a3e1666f458dc08cf4d8ca92c
+  - enabled: 1
+    path: Assets/_App/Scenes/ClassQuizScene.unity
+    guid: 0095bf2110d11814bbb47fa5724dc463
+  - enabled: 1
+    path: Assets/_App/Scenes/TakeQuizScene.unity
+    guid: 4b7d6df385808c546adcfa7aa335bae8
+  - enabled: 1
+    path: Assets/_App/Scenes/ReviewQuizScene.unity
+    guid: c60971eac92aac7479a001a0d47d4a48
+  m_configObjects:
+    UnityEditor.XR.ARCore.ARCoreSettings: {fileID: 11400000, guid: 38dac99fac1e6274999f8e4d04cd8471, type: 2}
+    com.unity.input.settings.actions: {fileID: -944628639613478452, guid: 289c1b55c9541489481df5cc06664110, type: 3}
+    com.unity.xr.arfoundation.simulation_settings: {fileID: 11400000, guid: b5d3ec16ea6af6b48a53513bb3e58906, type: 2}
+    com.unity.xr.management.loader_settings: {fileID: 11400000, guid: b1308228732fcc4479592e7737939802, type: 2}
+  m_UseUCBPForAssetBundles: 0

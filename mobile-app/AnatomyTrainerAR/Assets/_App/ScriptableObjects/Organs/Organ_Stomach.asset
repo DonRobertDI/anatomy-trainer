@@ -1,0 +1,134 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 2fa706fbf5a422843ba292cabb961785, type: 3}
+  m_Name: Organ_Stomach
+  m_EditorClassIdentifier: 
+  _organId: stomach
+  _displayName: Stomach
+  _icon: {fileID: 21300000, guid: 00cb4d6db6c794648afa73d11d1592a6, type: 3}
+  _shortDescription: A muscular digestive organ that stores and breaks down food.
+  _overviewDescription: The stomach is a muscular hollow organ that stores food,
+    mixes it with gastric secretions, and begins the digestion of proteins before
+    the contents move into the small intestine.
+  _learningObjectives:
+  - At the end of this lesson, the learner will be able to identify the basic structure
+    and function of the stomach with at least 80% accuracy in a short quiz.
+  - At the end of this lesson, the learner will be able to explain how the stomach
+    contributes to mechanical and chemical digestion using correct terms.
+  - At the end of this lesson, the learner will be able to distinguish the role of
+    gastric acid, enzymes, and motility in digestion.
+  - At the end of this lesson, the learner will be able to recognize common assessment
+    findings associated with altered stomach function.
+  _keyFunctions:
+  - Stores food temporarily
+  - Mixes food with gastric secretions
+  - Begins protein digestion
+  - Moves chyme into the small intestine
+  _anatomyInfo: The stomach lies between the esophagus and small intestine and contains
+    regions such as the fundus, body, and pylorus.
+  _nursingNotes: Assess abdominal pain, nausea, vomiting, appetite, and signs of
+    gastrointestinal bleeding.
+  _organPrefab: {fileID: 7965446746650013659, guid: 95683e48f42622343b40aaa8a4ab5e0b, type: 3}
+  _dissectedPrefab: {fileID: 3360014903705618256, guid: 12f2b79be32e05643abeeeda334c9261, type: 3}
+  _localPosition: {x: 0, y: 0, z: 0}
+  _localEulerAngles: {x: 0, y: 0, z: 0}
+  _localScale: {x: 1, y: 1, z: 1}
+  _minScaleMultiplier: 0.5
+  _maxScaleMultiplier: 3
+  _defaultScaleMultiplier: 1
+  _data:
+    anatomyBlocks:
+    - heading: Main Regions
+      body: The stomach includes the cardia, fundus, body, and pylorus.
+      tags: []
+    - heading: Stomach Wall
+      body: The stomach wall contains layers of muscle and a mucosal lining that
+        protects against acid.
+      tags: []
+    - heading: Connection to Other Organs
+      body: The stomach receives food from the esophagus and empties chyme into the
+        duodenum.
+      tags: []
+    physiologyBlocks:
+    - heading: Mechanical Digestion
+      body: The stomach churns food through muscular contractions.
+      tags: []
+    - heading: Chemical Digestion
+      body: Gastric acid and enzymes such as pepsin begin the digestion of proteins.
+      tags: []
+    - heading: Formation of Chyme
+      body: Food mixes with gastric secretions to form chyme, which moves into the
+        small intestine.
+      tags: []
+    anatomyInfo:
+    - heading: Main Regions
+      body: The stomach includes the cardia, fundus, body, and pylorus.
+      tags: []
+    - heading: Stomach Wall
+      body: The stomach wall contains layers of muscle and a mucosal lining that
+        protects against acid.
+      tags: []
+    - heading: Connection to Other Organs
+      body: The stomach receives food from the esophagus and empties chyme into the
+        duodenum.
+      tags: []
+    nursingAssessment:
+    - Assess for abdominal discomfort
+    - Observe for nausea and vomiting
+    - Monitor appetite and oral intake
+    - Check for signs of bleeding such as dark vomitus or stool
+    nursingInterventions:
+    - Promote dietary modifications as appropriate
+    - Monitor hydration status
+    - Administer prescribed medications
+    - Educate about avoiding irritants such as alcohol or excessive NSAID use
+    nursingNotes:
+    - Persistent vomiting may lead to dehydration
+    - Bleeding from the upper GI tract requires immediate attention
+    nursingRedFlags:
+    - Severe abdominal pain
+    - Persistent vomiting
+    - Blood in vomit
+    - Black tarry stool
+    - Sudden abdominal rigidity
+    commonDisordersBlocks:
+    - heading: Gastritis
+      body: Gastritis is inflammation of the stomach lining that may cause abdominal
+        pain, nausea, vomiting, and indigestion.
+      tags: []
+    - heading: Peptic Ulcer Disease
+      body: Peptic ulcer disease involves sores in the lining of the stomach or duodenum,
+        often linked to Helicobacter pylori infection or prolonged NSAID use.
+      tags: []
+    - heading: Gastroesophageal Reflux Disease
+      body: GERD is a condition in which stomach acid frequently flows back into
+        the esophagus, causing heartburn and irritation.
+      tags: []
+    glossary:
+    - term: Gastric Juice
+      definition: A digestive fluid in the stomach containing acid and enzymes.
+    - term: Pepsin
+      definition: An enzyme in the stomach that begins the digestion of proteins.
+    - term: Mucosa
+      definition: The inner lining of the stomach that protects it from acid.
+    - term: Peristalsis
+      definition: Wave-like muscular contractions that move food through the digestive
+        tract.
+    - term: Chyme
+      definition: The semi-liquid mixture of partially digested food and gastric
+        juice.
+    referencesApa:
+    - Tortora, G. J., & Derrickson, B. (2017). Principles of anatomy and physiology.
+      Wiley.
+    - Marieb, E. N., & Hoehn, K. (2019). Human anatomy & physiology. Pearson.
+    - Lewis, S. L., Bucher, L., Heitkemper, M. M., Harding, M., Kwong, J., & Roberts,
+      D. (2020). Medical-surgical nursing. Elsevier.

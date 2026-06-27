@@ -1,0 +1,6 @@
+What is the main function of the kidneys?|Kidneys filter waste and extra water from the blood to make urine.|filter,waste,urine,water
+How do kidneys help control blood pressure?|They balance fluid and release hormones that help regulate blood pressure.|blood pressure,fluid balance,hormones
+What is urine made of?|Urine is mostly water plus waste products and extra salts filtered from the blood.|urine,waste,salts,water
+Why is hydration important for kidneys?|Enough water helps kidneys filter waste properly and prevents urine from becoming too concentrated.|hydration,water,filtering
+What are signs of kidney problems?|Swelling, changes in urination, foamy urine, fatigue, or high blood pressure.|swelling,urination,foamy,fatigue,high bp
+What nursing assessments relate to kidneys?|Monitor intake and output (I&O), urine color, swelling, blood pressure, and hydration status.|i&o,urine,edema,bp,hydration

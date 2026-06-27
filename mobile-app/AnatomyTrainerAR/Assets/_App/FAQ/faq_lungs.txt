@@ -1,0 +1,6 @@
+What is the main function of the lungs?|The lungs exchange gases: they bring oxygen into the blood and remove carbon dioxide.|oxygen,carbon dioxide,gas exchange,breathing
+What happens when you inhale and exhale?|Inhaling brings air into the lungs; exhaling pushes air out and removes carbon dioxide.|inhale,exhale,air,co2
+What are alveoli?|Alveoli are tiny air sacs where oxygen and carbon dioxide are exchanged with the blood.|alveoli,air sacs,exchange
+Why do we need oxygen?|Oxygen is needed by cells to produce energy so the body can function.|oxygen,cells,energy
+What are common signs of breathing difficulty?|Fast breathing, shortness of breath, wheezing, chest tightness, or low oxygen saturation.|shortness of breath,wheeze,fast breathing,spo2
+What are basic nursing assessments for the lungs?|Check respiratory rate, lung sounds, oxygen saturation, chest movement, and breathing effort.|assessment,respiratory rate,lung sounds,spo2

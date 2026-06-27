@@ -1,0 +1,157 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 2fa706fbf5a422843ba292cabb961785, type: 3}
+  m_Name: Organ_Heart
+  m_EditorClassIdentifier: 
+  _organId: heart
+  _displayName: Heart
+  _icon: {fileID: 21300000, guid: 1f9b54baa83675943be244e829dd8a43, type: 3}
+  _shortDescription: A muscular organ that pumps blood throughout the body.
+  _overviewDescription: The heart is a hollow muscular organ located in the thoracic
+    cavity between the lungs. Its main function is to pump blood throughout the body.
+    It supports pulmonary circulation, which carries blood to the lungs for oxygenation,
+    and systemic circulation, which delivers oxygen-rich blood to body tissues.
+  _learningObjectives:
+  - At the end of this lesson, the learner will be able to identify the four chambers
+    of the heart and state their basic functions with at least 80% accuracy in a
+    short quiz.
+  - At the end of this lesson, the learner will be able to distinguish the flow of
+    oxygenated and deoxygenated blood through the heart and major blood vessels with
+    at least 80% accuracy in a post-lesson activity.
+  - At the end of this lesson, the learner will be able to describe the role of the
+    major heart valves in maintaining one-way blood flow using correct anatomical
+    terms.
+  - At the end of this lesson, the learner will be able to explain the importance
+    of the heart in systemic and pulmonary circulation and relate this to basic nursing
+    assessment findings.
+  _keyFunctions:
+  - Pumps deoxygenated blood to the lungs for oxygenation
+  - Pumps oxygenated blood to the body through systemic circulation
+  - Maintains blood pressure and continuous blood flow
+  - Supports oxygen and nutrient delivery to tissues
+  _anatomyInfo: 'The heart has four chambers: right atrium, right ventricle, left
+    atrium, and left ventricle. It contains valves that maintain one-way blood flow
+    and is connected to major blood vessels such as the vena cavae, pulmonary artery,
+    pulmonary veins, and aorta.'
+  _nursingNotes: Assess heart rate, rhythm, blood pressure, chest pain, dyspnea,
+    and peripheral perfusion.
+  _organPrefab: {fileID: 1710317514172365724, guid: fdc2e202950f6804db330a93c8a759ed, type: 3}
+  _dissectedPrefab: {fileID: 6588505993071408632, guid: 561bb6778cb9e2349a43447f5494157b, type: 3}
+  _localPosition: {x: 0, y: 0, z: 0}
+  _localEulerAngles: {x: 0, y: 0, z: 0}
+  _localScale: {x: 1, y: 1, z: 1}
+  _minScaleMultiplier: 0.5
+  _maxScaleMultiplier: 3
+  _defaultScaleMultiplier: 1
+  _data:
+    anatomyBlocks:
+    - heading: Chambers of the Heart
+      body: 'The heart has four chambers: the right atrium, right ventricle, left
+        atrium, and left ventricle. The atria receive blood, while the ventricles
+        pump blood out of the heart.'
+      tags: []
+    - heading: Major Valves
+      body: The tricuspid valve lies between the right atrium and right ventricle,
+        while the mitral valve lies between the left atrium and left ventricle. The
+        pulmonary and aortic valves regulate blood flow out of the ventricles.
+      tags: []
+    - heading: Major Blood Vessels
+      body: The superior and inferior vena cava return deoxygenated blood from the
+        body to the right atrium. The pulmonary artery carries blood to the lungs,
+        the pulmonary veins return oxygenated blood to the left atrium, and the aorta
+        distributes oxygenated blood to the body.
+      tags: []
+    physiologyBlocks:
+    - heading: Blood Flow Through the Heart
+      body: Deoxygenated blood enters the right atrium, flows into the right ventricle,
+        and is pumped to the lungs through the pulmonary artery. Oxygenated blood
+        returns from the lungs to the left atrium, moves into the left ventricle,
+        and is pumped to the body through the aorta.
+      tags: []
+    - heading: Cardiac Cycle
+      body: The cardiac cycle includes contraction and relaxation phases that allow
+        the heart to fill with blood and then pump it out efficiently.
+      tags: []
+    - heading: One-Way Blood Flow
+      body: Heart valves open and close in response to pressure changes. Their function
+        is to prevent the backflow of blood and maintain efficient circulation.
+      tags: []
+    anatomyInfo:
+    - heading: Chambers of the Heart
+      body: 'The heart has four chambers: the right atrium, right ventricle, left
+        atrium, and left ventricle. The atria receive blood, while the ventricles
+        pump blood out of the heart.'
+      tags: []
+    - heading: Major Valves
+      body: The tricuspid valve lies between the right atrium and right ventricle,
+        while the mitral valve lies between the left atrium and left ventricle. The
+        pulmonary and aortic valves regulate blood flow out of the ventricles.
+      tags: []
+    - heading: Major Blood Vessels
+      body: The superior and inferior vena cava return deoxygenated blood from the
+        body to the right atrium. The pulmonary artery carries blood to the lungs,
+        the pulmonary veins return oxygenated blood to the left atrium, and the aorta
+        distributes oxygenated blood to the body.
+      tags: []
+    nursingAssessment:
+    - Assess heart rate and rhythm
+    - Monitor blood pressure and peripheral pulses
+    - Observe for chest pain, dyspnea, and fatigue
+    - Assess skin color, capillary refill, and signs of poor perfusion
+    nursingInterventions:
+    - Promote rest and reduce factors that increase cardiac workload
+    - Monitor vital signs regularly
+    - Administer prescribed medications as ordered
+    - Educate the patient on heart-healthy lifestyle practices
+    nursingNotes:
+    - Document abnormal heart sounds or rhythm changes
+    - Report worsening chest pain or shortness of breath promptly
+    nursingRedFlags:
+    - Chest pain
+    - Shortness of breath
+    - Irregular pulse
+    - Cyanosis or poor perfusion
+    - Sudden drop in blood pressure
+    commonDisordersBlocks:
+    - heading: Hypertension
+      body: Hypertension is a condition in which blood pressure remains consistently
+        elevated. Over time, it increases the workload of the heart and may contribute
+        to heart failure, stroke, and kidney damage.
+      tags: []
+    - heading: Coronary Artery Disease
+      body: Coronary artery disease occurs when the coronary arteries narrow due
+        to plaque buildup. This reduces blood flow to the myocardium and may lead
+        to chest pain or myocardial infarction.
+      tags: []
+    - heading: Heart Failure
+      body: Heart failure happens when the heart cannot pump enough blood to meet
+        the body's needs. Common signs include fatigue, shortness of breath, and
+        fluid retention.
+      tags: []
+    glossary:
+    - term: Myocardium
+      definition: The muscular middle layer of the heart responsible for contraction.
+    - term: Cardiac Output
+      definition: The amount of blood pumped by the heart in one minute.
+    - term: Coronary Arteries
+      definition: Blood vessels that supply oxygenated blood to the heart muscle.
+    - term: Systole
+      definition: The phase of the cardiac cycle when the ventricles contract.
+    - term: Diastole
+      definition: The phase of the cardiac cycle when the heart chambers relax and
+        fill with blood.
+    referencesApa:
+    - Tortora, G. J., & Derrickson, B. (2017). Principles of anatomy and physiology.
+      Wiley.
+    - Marieb, E. N., & Hoehn, K. (2019). Human anatomy & physiology. Pearson.
+    - Lewis, S. L., Bucher, L., Heitkemper, M. M., Harding, M., Kwong, J., & Roberts,
+      D. (2020). Medical-surgical nursing. Elsevier.

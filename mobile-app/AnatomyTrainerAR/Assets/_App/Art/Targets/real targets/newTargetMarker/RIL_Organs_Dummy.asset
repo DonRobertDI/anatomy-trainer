@@ -1,0 +1,89 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 848409ee8ba454f42a5ddff137688a27, type: 3}
+  m_Name: RIL_Organs_Dummy
+  m_EditorClassIdentifier: 
+  m_GuidLow: 5199597996092442037
+  m_GuidHigh: 10701029275493007280
+  m_DataStore:
+    m_Storage: []
+  m_Images:
+  - m_SerializedGuid:
+      m_GuidLow: 4940827169962454076
+      m_GuidHigh: 5856370097278800807
+    m_SerializedTextureGuid:
+      m_GuidLow: 13525589420075707661
+      m_GuidHigh: 7870033578418892395
+    m_Size: {x: 0.1, y: 0.070700005}
+    m_SpecifySize: 1
+    m_Name: menu
+    m_Texture: {fileID: 0}
+  - m_SerializedGuid:
+      m_GuidLow: 5464666387530451653
+      m_GuidHigh: 17385815913865924532
+    m_SerializedTextureGuid:
+      m_GuidLow: 18015596009689556009
+      m_GuidHigh: 6354425106446521336
+    m_Size: {x: 0.1, y: 0.1}
+    m_SpecifySize: 1
+    m_Name: intestine
+    m_Texture: {fileID: 0}
+  - m_SerializedGuid:
+      m_GuidLow: 4991091848964726321
+      m_GuidHigh: 2812310155054108826
+    m_SerializedTextureGuid:
+      m_GuidLow: 15871989027029584758
+      m_GuidHigh: 15405206526156780984
+    m_Size: {x: 0.1, y: 0.1}
+    m_SpecifySize: 1
+    m_Name: kidney
+    m_Texture: {fileID: 0}
+  - m_SerializedGuid:
+      m_GuidLow: 4643118049541473391
+      m_GuidHigh: 10662508019252301738
+    m_SerializedTextureGuid:
+      m_GuidLow: 4333674374732778703
+      m_GuidHigh: 8823946439529298170
+    m_Size: {x: 0.1, y: 0.1}
+    m_SpecifySize: 1
+    m_Name: liver
+    m_Texture: {fileID: 0}
+  - m_SerializedGuid:
+      m_GuidLow: 5258944457074554923
+      m_GuidHigh: 14756863093666829502
+    m_SerializedTextureGuid:
+      m_GuidLow: 7180091471794987965
+      m_GuidHigh: 7566360401379379000
+    m_Size: {x: 0.1, y: 0.1}
+    m_SpecifySize: 1
+    m_Name: lungs
+    m_Texture: {fileID: 0}
+  - m_SerializedGuid:
+      m_GuidLow: 4808014720455114696
+      m_GuidHigh: 7490025086740761263
+    m_SerializedTextureGuid:
+      m_GuidLow: 10854826037916959233
+      m_GuidHigh: 12141953233907135227
+    m_Size: {x: 0.1, y: 0.1}
+    m_SpecifySize: 1
+    m_Name: heart
+    m_Texture: {fileID: 0}
+  - m_SerializedGuid:
+      m_GuidLow: 4669730576443963855
+      m_GuidHigh: 7726013382169539489
+    m_SerializedTextureGuid:
+      m_GuidLow: 3644654478074521100
+      m_GuidHigh: 3991150925148196955
+    m_Size: {x: 0.1, y: 0.1}
+    m_SpecifySize: 1
+    m_Name: stomach
+    m_Texture: {fileID: 0}

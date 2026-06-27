@@ -1,0 +1,142 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 2fa706fbf5a422843ba292cabb961785, type: 3}
+  m_Name: Organ_Kidney
+  m_EditorClassIdentifier: 
+  _organId: kidney
+  _displayName: Kidney
+  _icon: {fileID: 21300000, guid: d227c4d1f6cf43a48a483d86da17970e, type: 3}
+  _shortDescription: Bean-shaped organ that filters blood and forms urine.
+  _overviewDescription: The kidneys are paired organs that filter blood, remove waste
+    products, regulate fluid and electrolyte balance, and help maintain blood pressure
+    and acid-base balance.
+  _learningObjectives:
+  - At the end of this lesson, the learner will be able to identify the basic structures
+    of the kidney and nephron with at least 80% accuracy in a short quiz.
+  - At the end of this lesson, the learner will be able to explain the processes
+    of filtration, reabsorption, and urine formation using correct terms.
+  - At the end of this lesson, the learner will be able to relate kidney function
+    to fluid, electrolyte, and waste regulation in the body.
+  - At the end of this lesson, the learner will be able to recognize common assessment
+    findings associated with impaired kidney function.
+  _keyFunctions:
+  - Filters blood and removes waste
+  - Forms urine
+  - Regulates fluid and electrolyte balance
+  - Helps maintain blood pressure
+  _anatomyInfo: Each kidney contains an outer cortex and inner medulla. The nephron
+    is the functional unit responsible for filtration and urine formation.
+  _nursingNotes: Assess urine output, edema, blood pressure, and laboratory indicators
+    of renal function.
+  _organPrefab: {fileID: 4158947922122002940, guid: fced8531e8366a14ba1d1dbb021d784c, type: 3}
+  _dissectedPrefab: {fileID: 235602737119319545, guid: 96a13f8ab34a34546816a52302eede3b, type: 3}
+  _localPosition: {x: 0, y: 0, z: 0}
+  _localEulerAngles: {x: 0, y: 0, z: 0}
+  _localScale: {x: 1, y: 1, z: 1}
+  _minScaleMultiplier: 0.5
+  _maxScaleMultiplier: 3
+  _defaultScaleMultiplier: 1
+  _data:
+    anatomyBlocks:
+    - heading: Gross Structure
+      body: The kidneys are bean-shaped organs located in the posterior abdominal
+        region. Each kidney contains a cortex, medulla, and renal pelvis.
+      tags: []
+    - heading: Nephron
+      body: The nephron is the functional unit of the kidney and includes the glomerulus,
+        Bowman's capsule, tubules, and collecting duct.
+      tags: []
+    - heading: Urinary Outflow
+      body: Urine formed in the kidneys passes through the ureters to the bladder
+        for storage before elimination.
+      tags: []
+    physiologyBlocks:
+    - heading: Filtration
+      body: Blood enters the glomerulus, where water and small solutes are filtered
+        into the nephron.
+      tags: []
+    - heading: Reabsorption
+      body: Useful substances such as water, glucose, and electrolytes are reabsorbed
+        back into the bloodstream.
+      tags: []
+    - heading: Urine Formation
+      body: After filtration and reabsorption, remaining waste products form urine
+        for elimination.
+      tags: []
+    anatomyInfo:
+    - heading: Gross Structure
+      body: The kidneys are bean-shaped organs located in the posterior abdominal
+        region. Each kidney contains a cortex, medulla, and renal pelvis.
+      tags: []
+    - heading: Nephron
+      body: The nephron is the functional unit of the kidney and includes the glomerulus,
+        Bowman's capsule, tubules, and collecting duct.
+      tags: []
+    - heading: Urinary Outflow
+      body: Urine formed in the kidneys passes through the ureters to the bladder
+        for storage before elimination.
+      tags: []
+    nursingAssessment:
+    - Monitor urine output and characteristics
+    - Assess edema and fluid balance
+    - Check blood pressure regularly
+    - Observe for signs of electrolyte imbalance
+    nursingInterventions:
+    - Maintain accurate intake and output records
+    - Encourage prescribed fluid management
+    - Monitor laboratory results
+    - Report reduced urine output promptly
+    nursingNotes:
+    - Kidney dysfunction may alter fluid, electrolyte, and acid-base balance
+    - Early recognition of decreased urine output is important
+    nursingRedFlags:
+    - Oliguria
+    - Hematuria
+    - Severe edema
+    - Hypertension
+    - Sudden change in mental status with renal dysfunction
+    commonDisordersBlocks:
+    - heading: Acute Kidney Injury
+      body: Acute kidney injury is a sudden decline in kidney function that reduces
+        the kidneys' ability to filter waste products and maintain fluid and electrolyte
+        balance.
+      tags: []
+    - heading: Chronic Kidney Disease
+      body: Chronic kidney disease is a gradual loss of kidney function over time.
+        It may lead to waste buildup, anemia, hypertension, and eventually kidney
+        failure.
+      tags: []
+    - heading: Kidney Stones
+      body: Kidney stones are hard mineral deposits that form in the urinary tract
+        and may cause severe flank pain, hematuria, and urinary obstruction.
+      tags: []
+    glossary:
+    - term: Nephron
+      definition: The functional unit of the kidney responsible for filtering blood
+        and forming urine.
+    - term: Glomerulus
+      definition: A network of capillaries in the nephron where blood filtration
+        begins.
+    - term: Filtration
+      definition: The process of removing water and small solutes from the blood
+        into the nephron.
+    - term: Reabsorption
+      definition: The movement of needed substances from the filtrate back into the
+        blood.
+    - term: Urine
+      definition: The liquid waste product formed by the kidneys.
+    referencesApa:
+    - Tortora, G. J., & Derrickson, B. (2017). Principles of anatomy and physiology.
+      Wiley.
+    - Marieb, E. N., & Hoehn, K. (2019). Human anatomy & physiology. Pearson.
+    - Lewis, S. L., Bucher, L., Heitkemper, M. M., Harding, M., Kwong, J., & Roberts,
+      D. (2020). Medical-surgical nursing. Elsevier.

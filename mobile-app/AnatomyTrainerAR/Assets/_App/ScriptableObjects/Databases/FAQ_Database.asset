@@ -1,0 +1,326 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 2567f3155bdf6b047baa96329c3e67f1, type: 3}
+  m_Name: FAQ_Database
+  m_EditorClassIdentifier: 
+  organFaqs:
+  - organId: heart
+    faqs:
+    - question: What is the main function of the heart?
+      answer: The heart is a muscular pump that circulates blood. It sends oxygen-poor
+        blood to the lungs for oxygenation and then pumps oxygen-rich blood to the
+        rest of the body.
+      keywords:
+      - pump
+      - blood
+      - circulation
+      - oxygen
+    - question: What are the chambers of the heart?
+      answer: 'The heart has four chambers: right atrium, right ventricle, left atrium,
+        and left ventricle. Atria receive blood; ventricles pump blood out of the
+        heart.'
+      keywords:
+      - atria
+      - ventricles
+      - four chambers
+    - question: What do heart valves do?
+      answer: Valves keep blood moving one direction and prevent backflow. The main
+        valves are tricuspid, pulmonary, mitral (bicuspid), and aortic valves.
+      keywords:
+      - valves
+      - backflow
+      - tricuspid
+      - mitral
+      - aortic
+    - question: What are coronary arteries?
+      answer: Coronary arteries supply oxygen-rich blood to the heart muscle (myocardium).
+        If a coronary artery is blocked, it can lead to ischemia or a heart attack.
+      keywords:
+      - coronary
+      - myocardium
+      - ischemia
+    - question: What are common warning signs of heart problems?
+      answer: Common warning signs include chest pain/pressure, shortness of breath,
+        unusual fatigue, dizziness, palpitations, and swelling of legs/ankles. Always
+        seek medical help for severe symptoms.
+      keywords:
+      - chest pain
+      - shortness of breath
+      - palpitations
+      - swelling
+  - organId: lungs
+    faqs:
+    - question: What is the main function of the lungs?
+      answer: 'The lungs perform gas exchange: oxygen enters the blood and carbon
+        dioxide leaves the blood through tiny air sacs called alveoli.'
+      keywords:
+      - gas exchange
+      - alveoli
+      - oxygen
+      - carbon dioxide
+    - question: How does breathing happen?
+      answer: Breathing is driven mainly by the diaphragm. When it contracts, the
+        chest cavity expands and air flows in. When it relaxes, air flows out.
+      keywords:
+      - diaphragm
+      - inhalation
+      - exhalation
+    - question: What is the pleura?
+      answer: The pleura are thin membranes around the lungs. Pleural fluid reduces
+        friction so the lungs can move smoothly during breathing.
+      keywords:
+      - pleura
+      - pleural fluid
+      - membrane
+    - question: What are bronchi and bronchioles?
+      answer: Bronchi are large airways branching from the trachea into each lung.
+        They divide into smaller bronchioles that lead to alveoli.
+      keywords:
+      - trachea
+      - bronchi
+      - bronchioles
+      - airways
+    - question: Common lung conditions students should know?
+      answer: Common conditions include asthma (airway narrowing), pneumonia (infection),
+        and COPD (chronic airway limitation). Symptoms often include cough, wheeze,
+        and shortness of breath.
+      keywords:
+      - asthma
+      - pneumonia
+      - COPD
+      - cough
+      - wheeze
+  - organId: kidney
+    faqs:
+    - question: What do the kidneys do?
+      answer: "Kidneys filter the blood to remove wastes and extra water, forming
+        urine. They also regulate electrolytes, acid\u2013base balance, and blood
+        pressure."
+      keywords:
+      - filter
+      - urine
+      - electrolytes
+      - blood pressure
+    - question: What is a nephron?
+      answer: A nephron is the functional unit of the kidney where filtration, reabsorption,
+        and secretion occur. Each kidney contains about a million nephrons.
+      keywords:
+      - nephron
+      - filtration
+      - reabsorption
+    - question: What hormones are linked to kidney function?
+      answer: Kidneys help regulate blood pressure via renin, stimulate red blood
+        cell production via erythropoietin (EPO), and activate vitamin D for calcium
+        balance.
+      keywords:
+      - renin
+      - EPO
+      - vitamin D
+    - question: What do creatinine and GFR indicate?
+      answer: Creatinine is a waste product used to estimate kidney filtration. GFR
+        (glomerular filtration rate) reflects how well kidneys filter blood; lower
+        GFR suggests reduced kidney function.
+      keywords:
+      - creatinine
+      - GFR
+      - kidney function
+    - question: What are common kidney-related problems?
+      answer: Common problems include kidney stones, urinary tract infections that
+        ascend to the kidney (pyelonephritis), and chronic kidney disease. Symptoms
+        may include pain, fever, swelling, or changes in urination.
+      keywords:
+      - stones
+      - UTI
+      - pyelonephritis
+      - CKD
+  - organId: liver
+    faqs:
+    - question: What are the main functions of the liver?
+      answer: The liver processes nutrients, produces bile, detoxifies substances,
+        stores glycogen and vitamins, and produces proteins like albumin and clotting
+        factors.
+      keywords:
+      - bile
+      - detox
+      - albumin
+      - clotting factors
+      - glycogen
+    - question: What is bile and why is it important?
+      answer: Bile helps emulsify fats so they can be digested and absorbed. It is
+        produced by the liver and stored in the gallbladder.
+      keywords:
+      - bile
+      - fat digestion
+      - gallbladder
+    - question: How does blood flow through the liver?
+      answer: The liver receives oxygenated blood from the hepatic artery and nutrient-rich
+        blood from the portal vein. Blood drains via hepatic veins into the inferior
+        vena cava.
+      keywords:
+      - portal vein
+      - hepatic artery
+      - hepatic vein
+    - question: What is the portal circulation?
+      answer: Portal circulation carries nutrients and substances absorbed from the
+        intestines to the liver first, where they can be processed or detoxified
+        before entering systemic circulation.
+      keywords:
+      - portal circulation
+      - detoxification
+      - intestines
+    - question: Common signs of liver issues?
+      answer: Possible signs include jaundice (yellow skin/eyes), dark urine, pale
+        stool, easy bruising/bleeding, abdominal swelling, and fatigue. Severe symptoms
+        need medical evaluation.
+      keywords:
+      - jaundice
+      - dark urine
+      - pale stool
+      - bruising
+  - organId: stomach
+    faqs:
+    - question: What does the stomach do?
+      answer: The stomach stores food, mixes it, and starts protein digestion using
+        acid and enzymes. It turns food into a semi-liquid called chyme.
+      keywords:
+      - digestion
+      - acid
+      - chyme
+      - protein
+    - question: What are the main parts of the stomach?
+      answer: Main parts include the cardia, fundus, body, antrum, and pylorus. The
+        pyloric sphincter controls emptying into the small intestine.
+      keywords:
+      - cardia
+      - fundus
+      - pylorus
+      - sphincter
+    - question: "Why doesn\u2019t the stomach digest itself?"
+      answer: The stomach lining produces mucus and bicarbonate that protect it from
+        acid. Cells also regenerate regularly to maintain the barrier.
+      keywords:
+      - mucus
+      - bicarbonate
+      - protection
+    - question: What is gastric acid for?
+      answer: Gastric acid helps break down food, kills many microbes, and activates
+        digestive enzymes like pepsin for protein digestion.
+      keywords:
+      - HCl
+      - pepsin
+      - enzymes
+    - question: Common stomach problems?
+      answer: Common problems include gastritis, peptic ulcers, and GERD. Symptoms
+        can include burning pain, nausea, bloating, or reflux.
+      keywords:
+      - gastritis
+      - ulcer
+      - GERD
+      - reflux
+  - organId: intestine
+    faqs:
+    - question: What is the difference between small and large intestine?
+      answer: The small intestine mainly digests food and absorbs nutrients. The
+        large intestine mainly absorbs water/electrolytes and forms stool.
+      keywords:
+      - small intestine
+      - large intestine
+      - absorption
+      - stool
+    - question: What are the parts of the small intestine?
+      answer: 'The small intestine has three parts: duodenum (first), jejunum (middle),
+        and ileum (last). Most absorption happens in the jejunum and ileum.'
+      keywords:
+      - duodenum
+      - jejunum
+      - ileum
+    - question: How does the intestine absorb nutrients efficiently?
+      answer: The lining has folds, villi, and microvilli which greatly increase
+        surface area for absorption into blood and lymphatic vessels.
+      keywords:
+      - villi
+      - microvilli
+      - surface area
+      - absorption
+    - question: What is peristalsis?
+      answer: Peristalsis is the wave-like muscle contraction that moves food through
+        the digestive tract. It helps push contents forward even against gravity.
+      keywords:
+      - peristalsis
+      - motility
+      - smooth muscle
+    - question: Common intestinal issues students should know?
+      answer: Common issues include diarrhea, constipation, intestinal infections,
+        and bowel obstruction. Red flags include severe pain, blood in stool, persistent
+        vomiting, or dehydration.
+      keywords:
+      - diarrhea
+      - constipation
+      - obstruction
+      - blood in stool
+  - organId: pancreas
+    faqs:
+    - question: What is the main function of the pancreas?
+      answer: The pancreas has both digestive and endocrine functions. It produces
+        digestive enzymes that help break down food and hormones such as insulin
+        and glucagon that help regulate blood glucose levels.
+      keywords:
+      - pancreas
+      - function
+      - digestive
+      - endocrine
+      - blood sugar
+    - question: Is the pancreas part of the digestive system or endocrine system?
+      answer: The pancreas is part of both the digestive and endocrine systems. Its
+        exocrine portion releases digestive enzymes, while its endocrine portion
+        releases hormones into the bloodstream.
+      keywords:
+      - digestive system
+      - endocrine system
+      - exocrine
+      - endocrine
+    - question: What hormones does the pancreas produce?
+      answer: The pancreas mainly produces insulin and glucagon. These hormones help
+        maintain normal blood glucose levels.
+      keywords:
+      - insulin
+      - glucagon
+      - hormones
+      - blood glucose
+    - question: What is the exocrine function of the pancreas?
+      answer: The exocrine pancreas produces digestive enzymes such as amylase, lipase,
+        and proteases. These enzymes are released into the small intestine to help
+        digest carbohydrates, fats, and proteins.
+      keywords:
+      - exocrine
+      - digestive enzymes
+      - amylase
+      - lipase
+      - proteases
+    - question: What is the endocrine function of the pancreas?
+      answer: The endocrine pancreas releases hormones into the bloodstream. These
+        hormones, especially insulin and glucagon, help regulate blood sugar levels.
+      keywords:
+      - endocrine
+      - insulin
+      - glucagon
+      - blood sugar
+      - hormones
+    - question: What are common disorders of the pancreas?
+      answer: Common pancreatic disorders include pancreatitis, diabetes mellitus,
+        and pancreatic cancer. These conditions can affect digestion, glucose regulation,
+        or both.
+      keywords:
+      - pancreatitis
+      - diabetes
+      - pancreatic cancer
+      - disorders

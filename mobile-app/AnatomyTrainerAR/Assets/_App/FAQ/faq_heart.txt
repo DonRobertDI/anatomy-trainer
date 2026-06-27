@@ -1,0 +1,6 @@
+What is the main function of the heart?|The heart pumps blood to deliver oxygen and nutrients to the body and bring waste back for removal.|pump,blood,function,circulation,oxygen
+What are the chambers of the heart?|The heart has four chambers: right atrium, right ventricle, left atrium, and left ventricle.|chambers,atrium,ventricle,four
+What is the difference between arteries and veins?|Arteries carry blood away from the heart, while veins carry blood back to the heart.|arteries,veins,blood vessels,away,back
+What is heart rate?|Heart rate is the number of times the heart beats per minute (bpm).|heart rate,bpm,beats,pulse
+What is blood pressure?|Blood pressure is the force of blood pushing against artery walls as the heart pumps.|blood pressure,bp,arteries,force
+What are common nursing checks for the heart?|Monitor pulse, blood pressure, chest pain, breathing, skin color, and oxygen saturation if needed.|nursing,monitor,pulse,bp,chest pain,oxygen

@@ -1,0 +1,2686 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 0230b51c451b9104ab222ac635fa91b6, type: 3}
+  m_Name: MainQuizDatabase
+  m_EditorClassIdentifier: 
+  questions:
+  - id: heart_mcq_001
+    organ: Heart
+    mode: 0
+    difficulty: 0
+    questionText: What organ pumps blood throughout the body?
+    rationale: The heart is the muscular organ responsible for pumping blood through
+      the circulatory system.
+    choices:
+    - Heart
+    - Lungs
+    - Liver
+    - Kidney
+    correctAnswerIndex: 0
+  - id: heart_mcq_002
+    organ: Heart
+    mode: 0
+    difficulty: 0
+    questionText: Which chamber of the heart pumps oxygenated blood to the body?
+    rationale: The left ventricle pumps oxygenated blood into the aorta for systemic
+      circulation.
+    choices:
+    - Right atrium
+    - Left ventricle
+    - Right ventricle
+    - Left atrium
+    correctAnswerIndex: 1
+  - id: heart_mcq_003
+    organ: Heart
+    mode: 0
+    difficulty: 0
+    questionText: Which blood vessel carries oxygenated blood away from the left
+      ventricle?
+    rationale: The aorta carries oxygen-rich blood from the left ventricle to the
+      body.
+    choices:
+    - Pulmonary artery
+    - Superior vena cava
+    - Aorta
+    - Inferior vena cava
+    correctAnswerIndex: 2
+  - id: heart_mcq_004
+    organ: Heart
+    mode: 0
+    difficulty: 0
+    questionText: Which side of the heart receives deoxygenated blood from the body?
+    rationale: The right side of the heart receives deoxygenated blood returning
+      from systemic circulation.
+    choices:
+    - Right side
+    - Left side
+    - Mitral side
+    - Aortic side
+    correctAnswerIndex: 0
+  - id: heart_mcq_005
+    organ: Heart
+    mode: 0
+    difficulty: 1
+    questionText: Which valve is located between the left atrium and left ventricle?
+    rationale: The mitral or bicuspid valve separates the left atrium and left ventricle.
+    choices:
+    - Tricuspid valve
+    - Pulmonary valve
+    - Aortic valve
+    - Mitral valve
+    correctAnswerIndex: 3
+  - id: heart_mcq_006
+    organ: Heart
+    mode: 0
+    difficulty: 1
+    questionText: Which valve prevents backflow from the right ventricle into the
+      right atrium?
+    rationale: The tricuspid valve prevents backflow into the right atrium during
+      ventricular contraction.
+    choices:
+    - Mitral valve
+    - Tricuspid valve
+    - Aortic valve
+    - Pulmonary valve
+    correctAnswerIndex: 1
+  - id: heart_mcq_007
+    organ: Heart
+    mode: 0
+    difficulty: 1
+    questionText: What is the primary function of the coronary arteries?
+    rationale: Coronary arteries supply oxygenated blood to the heart muscle itself.
+    choices:
+    - Carry blood to the lungs
+    - Drain blood from the body
+    - Supply the myocardium
+    - Control heart rhythm
+    correctAnswerIndex: 2
+  - id: heart_mcq_008
+    organ: Heart
+    mode: 0
+    difficulty: 2
+    questionText: Which part of the heart normally initiates the heartbeat?
+    rationale: The sinoatrial node is the natural pacemaker of the heart.
+    choices:
+    - SA node
+    - AV node
+    - Bundle of His
+    - Purkinje fibers
+    correctAnswerIndex: 0
+  - id: heart_mcq_009
+    organ: Heart
+    mode: 0
+    difficulty: 2
+    questionText: Which layer of the heart is primarily responsible for contraction?
+    rationale: The myocardium is the thick muscular middle layer responsible for
+      pumping action.
+    choices:
+    - Endocardium
+    - Myocardium
+    - Pericardium
+    - Epicardium
+    correctAnswerIndex: 1
+  - id: heart_mcq_010
+    organ: Heart
+    mode: 0
+    difficulty: 1
+    questionText: Which circulation carries blood between the heart and lungs?
+    rationale: Pulmonary circulation moves blood from the heart to the lungs and
+      back.
+    choices:
+    - Coronary circulation
+    - Systemic circulation
+    - Portal circulation
+    - Pulmonary circulation
+    correctAnswerIndex: 3
+  - id: heart_tf_001
+    organ: Heart
+    mode: 1
+    difficulty: 0
+    questionText: The heart has four chambers.
+    rationale: The heart has two atria and two ventricles.
+    choices:
+    - True
+    - False
+    correctAnswerIndex: 0
+  - id: heart_tf_002
+    organ: Heart
+    mode: 1
+    difficulty: 0
+    questionText: The left ventricle has a thicker wall than the right ventricle.
+    rationale: The left ventricle has a thicker muscular wall because it pumps blood
+      to the entire body.
+    choices:
+    - True
+    - False
+    correctAnswerIndex: 0
+  - id: heart_tf_003
+    organ: Heart
+    mode: 1
+    difficulty: 0
+    questionText: The pulmonary artery carries oxygen-rich blood.
+    rationale: The pulmonary artery usually carries deoxygenated blood from the right
+      ventricle to the lungs.
+    choices:
+    - True
+    - False
+    correctAnswerIndex: 1
+  - id: heart_tf_004
+    organ: Heart
+    mode: 1
+    difficulty: 1
+    questionText: The tricuspid valve is found on the left side of the heart.
+    rationale: The tricuspid valve is on the right side, between the right atrium
+      and right ventricle.
+    choices:
+    - True
+    - False
+    correctAnswerIndex: 1
+  - id: heart_tf_005
+    organ: Heart
+    mode: 1
+    difficulty: 1
+    questionText: The SA node is known as the natural pacemaker of the heart.
+    rationale: The SA node initiates the normal electrical impulse of the heart.
+    choices:
+    - True
+    - False
+    correctAnswerIndex: 0
+  - id: heart_case_001
+    organ: Heart
+    mode: 2
+    difficulty: 1
+    questionText: A patient has reduced blood flow to the heart muscle due to blockage
+      in the coronary arteries. Which structure is primarily affected?
+    rationale: Coronary arteries supply the myocardium. Blockage reduces oxygen delivery
+      to heart muscle.
+    choices:
+    - Pericardium
+    - Endocardium
+    - Myocardium
+    - Pleura
+    correctAnswerIndex: 2
+  - id: heart_case_002
+    organ: Heart
+    mode: 2
+    difficulty: 2
+    questionText: A patient has damage to the sinoatrial node. Which function is
+      most directly affected?
+    rationale: The SA node initiates the heartbeat, so damage affects heart rhythm
+      initiation.
+    choices:
+    - Blood oxygenation
+    - Heart rhythm initiation
+    - Valve closure
+    - Venous return
+    correctAnswerIndex: 1
+  - id: heart_mcq_011
+    organ: Heart
+    mode: 0
+    difficulty: 0
+    questionText: Which chamber receives oxygenated blood from the lungs?
+    rationale: The left atrium receives oxygenated blood returning from the lungs
+      through the pulmonary veins.
+    choices:
+    - Right atrium
+    - Right ventricle
+    - Left atrium
+    - Left ventricle
+    correctAnswerIndex: 2
+  - id: heart_mcq_012
+    organ: Heart
+    mode: 0
+    difficulty: 0
+    questionText: Which chamber pumps blood to the lungs?
+    rationale: The right ventricle pumps deoxygenated blood to the lungs through
+      the pulmonary artery.
+    choices:
+    - Left atrium
+    - Right ventricle
+    - Left ventricle
+    - Right atrium
+    correctAnswerIndex: 1
+  - id: heart_mcq_013
+    organ: Heart
+    mode: 0
+    difficulty: 0
+    questionText: Which blood vessels bring blood back to the heart from the body?
+    rationale: The venae cavae return deoxygenated blood from the body to the right
+      atrium.
+    choices:
+    - Venae cavae
+    - Pulmonary veins
+    - Aorta
+    - Coronary arteries
+    correctAnswerIndex: 0
+  - id: heart_mcq_014
+    organ: Heart
+    mode: 0
+    difficulty: 0
+    questionText: How many chambers does the human heart normally have?
+    rationale: 'The heart has four chambers: two atria and two ventricles.'
+    choices:
+    - Two
+    - Three
+    - Five
+    - Four
+    correctAnswerIndex: 3
+  - id: heart_mcq_015
+    organ: Heart
+    mode: 0
+    difficulty: 0
+    questionText: Which side of the heart mainly handles oxygenated blood?
+    rationale: The left side of the heart mainly receives and pumps oxygenated blood.
+    choices:
+    - Right side
+    - Left side
+    - Both equally
+    - Neither side
+    correctAnswerIndex: 1
+  - id: heart_mcq_016
+    organ: Heart
+    mode: 0
+    difficulty: 0
+    questionText: Which structure separates the left and right sides of the heart?
+    rationale: The septum separates the left and right sides of the heart.
+    choices:
+    - Valve
+    - Pleura
+    - Septum
+    - Pericardium
+    correctAnswerIndex: 2
+  - id: heart_mcq_017
+    organ: Heart
+    mode: 0
+    difficulty: 1
+    questionText: Which valve lies between the right atrium and right ventricle?
+    rationale: The tricuspid valve separates the right atrium from the right ventricle.
+    choices:
+    - Tricuspid valve
+    - Mitral valve
+    - Aortic valve
+    - Pulmonary valve
+    correctAnswerIndex: 0
+  - id: heart_mcq_018
+    organ: Heart
+    mode: 0
+    difficulty: 1
+    questionText: Which vessel returns oxygenated blood from the lungs to the heart?
+    rationale: Pulmonary veins carry oxygenated blood from the lungs to the left
+      atrium.
+    choices:
+    - Pulmonary artery
+    - Superior vena cava
+    - Aorta
+    - Pulmonary veins
+    correctAnswerIndex: 3
+  - id: heart_mcq_019
+    organ: Heart
+    mode: 0
+    difficulty: 1
+    questionText: Which chamber has the thickest muscular wall?
+    rationale: The left ventricle has the thickest wall because it pumps blood to
+      the entire body.
+    choices:
+    - Right ventricle
+    - Left ventricle
+    - Right atrium
+    - Left atrium
+    correctAnswerIndex: 1
+  - id: heart_mcq_020
+    organ: Heart
+    mode: 0
+    difficulty: 1
+    questionText: Which heart sound is commonly associated with closure of the AV
+      valves?
+    rationale: The first heart sound, S1, is produced mainly by closure of the mitral
+      and tricuspid valves.
+    choices:
+    - S2
+    - S3
+    - S1
+    - Murmur
+    correctAnswerIndex: 2
+  - id: heart_mcq_021
+    organ: Heart
+    mode: 0
+    difficulty: 1
+    questionText: Which structure prevents backflow into the left atrium during ventricular
+      contraction?
+    rationale: The mitral valve prevents blood from flowing backward into the left
+      atrium.
+    choices:
+    - Mitral valve
+    - Pulmonary valve
+    - Aortic arch
+    - Septum
+    correctAnswerIndex: 0
+  - id: heart_mcq_022
+    organ: Heart
+    mode: 0
+    difficulty: 1
+    questionText: The myocardium is best described as what?
+    rationale: The myocardium is the muscular layer of the heart wall.
+    choices:
+    - Outer membrane
+    - Heart muscle layer
+    - Sac around the heart
+    - Valve tissue
+    correctAnswerIndex: 1
+  - id: heart_tf_006
+    organ: Heart
+    mode: 1
+    difficulty: 0
+    questionText: The right atrium receives blood returning from the body.
+    rationale: The right atrium receives systemic venous blood from the superior
+      and inferior vena cava.
+    choices:
+    - True
+    - False
+    correctAnswerIndex: 0
+  - id: heart_tf_007
+    organ: Heart
+    mode: 1
+    difficulty: 0
+    questionText: The aorta carries blood away from the heart to the body.
+    rationale: The aorta is the main artery for systemic circulation.
+    choices:
+    - True
+    - False
+    correctAnswerIndex: 0
+  - id: heart_tf_008
+    organ: Heart
+    mode: 1
+    difficulty: 0
+    questionText: The heart is located in the abdominal cavity.
+    rationale: The heart is located in the thoracic cavity, not the abdomen.
+    choices:
+    - True
+    - False
+    correctAnswerIndex: 1
+  - id: heart_tf_009
+    organ: Heart
+    mode: 1
+    difficulty: 0
+    questionText: The left atrium receives oxygenated blood from the lungs.
+    rationale: Pulmonary veins return oxygenated blood to the left atrium.
+    choices:
+    - True
+    - False
+    correctAnswerIndex: 0
+  - id: heart_tf_010
+    organ: Heart
+    mode: 1
+    difficulty: 0
+    questionText: The heart contains only two chambers.
+    rationale: The human heart normally contains four chambers.
+    choices:
+    - True
+    - False
+    correctAnswerIndex: 1
+  - id: heart_tf_011
+    organ: Heart
+    mode: 1
+    difficulty: 0
+    questionText: The ventricles are the lower chambers of the heart.
+    rationale: The ventricles are the lower pumping chambers.
+    choices:
+    - True
+    - False
+    correctAnswerIndex: 0
+  - id: heart_tf_012
+    organ: Heart
+    mode: 1
+    difficulty: 0
+    questionText: The pulmonary artery usually carries deoxygenated blood.
+    rationale: It carries deoxygenated blood from the right ventricle to the lungs.
+    choices:
+    - True
+    - False
+    correctAnswerIndex: 0
+  - id: heart_tf_013
+    organ: Heart
+    mode: 1
+    difficulty: 1
+    questionText: The mitral valve is also called the bicuspid valve.
+    rationale: Mitral and bicuspid refer to the same valve.
+    choices:
+    - True
+    - False
+    correctAnswerIndex: 0
+  - id: heart_tf_014
+    organ: Heart
+    mode: 1
+    difficulty: 1
+    questionText: Coronary arteries supply blood to the lungs.
+    rationale: Coronary arteries supply the heart muscle, not the lungs.
+    choices:
+    - True
+    - False
+    correctAnswerIndex: 1
+  - id: heart_tf_015
+    organ: Heart
+    mode: 1
+    difficulty: 1
+    questionText: The left ventricle pumps blood into the aorta.
+    rationale: The aorta receives blood from the left ventricle.
+    choices:
+    - True
+    - False
+    correctAnswerIndex: 0
+  - id: heart_tf_016
+    organ: Heart
+    mode: 1
+    difficulty: 1
+    questionText: Pulmonary veins usually carry deoxygenated blood.
+    rationale: Pulmonary veins usually carry oxygenated blood.
+    choices:
+    - True
+    - False
+    correctAnswerIndex: 1
+  - id: heart_tf_017
+    organ: Heart
+    mode: 1
+    difficulty: 1
+    questionText: The septum helps separate oxygenated and deoxygenated blood in
+      the heart.
+    rationale: The septum divides the right and left sides of the heart.
+    choices:
+    - True
+    - False
+    correctAnswerIndex: 0
+  - id: heart_tf_018
+    organ: Heart
+    mode: 1
+    difficulty: 1
+    questionText: The tricuspid valve is located between the left atrium and left
+      ventricle.
+    rationale: That location belongs to the mitral valve, not the tricuspid valve.
+    choices:
+    - True
+    - False
+    correctAnswerIndex: 1
+  - id: heart_tf_019
+    organ: Heart
+    mode: 1
+    difficulty: 1
+    questionText: The myocardium is the main contractile layer of the heart.
+    rationale: The myocardium generates the pumping force of the heart.
+    choices:
+    - True
+    - False
+    correctAnswerIndex: 0
+  - id: heart_tf_020
+    organ: Heart
+    mode: 1
+    difficulty: 1
+    questionText: The SA node normally starts the electrical impulse of the heart.
+    rationale: The SA node is the normal pacemaker.
+    choices:
+    - True
+    - False
+    correctAnswerIndex: 0
+  - id: heart_case_003
+    organ: Heart
+    mode: 2
+    difficulty: 1
+    questionText: A patient has failure of the valve between the right atrium and
+      right ventricle. Which valve is affected?
+    rationale: The tricuspid valve is located between the right atrium and right
+      ventricle.
+    choices:
+    - Mitral valve
+    - Tricuspid valve
+    - Aortic valve
+    - Pulmonary valve
+    correctAnswerIndex: 1
+  - id: heart_case_004
+    organ: Heart
+    mode: 2
+    difficulty: 1
+    questionText: A patient has an enlarged left ventricle. Which function is most
+      directly associated with this chamber?
+    rationale: The left ventricle pumps blood to the systemic circulation.
+    choices:
+    - Receiving blood from the body
+    - Sending blood to the lungs
+    - Pumping blood to the body
+    - Generating bile
+    correctAnswerIndex: 2
+  - id: heart_case_005
+    organ: Heart
+    mode: 2
+    difficulty: 2
+    questionText: A patient develops blockage in a vessel supplying the myocardium.
+      Which vessel type is blocked?
+    rationale: Coronary arteries supply the myocardium with oxygenated blood.
+    choices:
+    - Coronary artery
+    - Pulmonary vein
+    - Vena cava
+    - Portal vein
+    correctAnswerIndex: 0
+  - id: heart_case_006
+    organ: Heart
+    mode: 2
+    difficulty: 2
+    questionText: A patient has damage to the mitral valve. Backflow would most likely
+      occur into which chamber?
+    rationale: The mitral valve separates the left atrium and left ventricle, so
+      failure can cause backflow into the left atrium.
+    choices:
+    - Right atrium
+    - Right ventricle
+    - Left ventricle
+    - Left atrium
+    correctAnswerIndex: 3
+  - id: heart_mcq_101
+    organ: Heart
+    mode: 0
+    difficulty: 0
+    questionText: Which chamber of the heart receives blood from the body?
+    rationale: The right atrium receives deoxygenated blood returning from the body.
+    choices:
+    - Right atrium
+    - Left atrium
+    - Right ventricle
+    - Left ventricle
+    correctAnswerIndex: 0
+  - id: heart_mcq_102
+    organ: Heart
+    mode: 0
+    difficulty: 0
+    questionText: Which chamber sends blood to the lungs?
+    rationale: The right ventricle pumps deoxygenated blood to the lungs.
+    choices:
+    - Right atrium
+    - Left ventricle
+    - Right ventricle
+    - Left atrium
+    correctAnswerIndex: 2
+  - id: heart_mcq_103
+    organ: Heart
+    mode: 0
+    difficulty: 1
+    questionText: Which vessel carries oxygenated blood from the lungs to the heart?
+    rationale: Pulmonary veins return oxygenated blood to the left atrium.
+    choices:
+    - Pulmonary artery
+    - Pulmonary veins
+    - Aorta
+    - Vena cava
+    correctAnswerIndex: 1
+  - id: heart_mcq_104
+    organ: Heart
+    mode: 0
+    difficulty: 1
+    questionText: What is the name of the valve between the right atrium and right
+      ventricle?
+    rationale: The tricuspid valve separates the right atrium and right ventricle.
+    choices:
+    - Mitral valve
+    - Aortic valve
+    - Pulmonary valve
+    - Tricuspid valve
+    correctAnswerIndex: 3
+  - id: heart_mcq_105
+    organ: Heart
+    mode: 0
+    difficulty: 2
+    questionText: Which part of the heart wall is the innermost layer?
+    rationale: The endocardium is the inner lining of the heart chambers.
+    choices:
+    - Endocardium
+    - Myocardium
+    - Pericardium
+    - Epicardium
+    correctAnswerIndex: 0
+  - id: heart_mcq_106
+    organ: Heart
+    mode: 0
+    difficulty: 2
+    questionText: Which structure carries blood away from the right ventricle?
+    rationale: The pulmonary artery carries blood from the right ventricle to the
+      lungs.
+    choices:
+    - Aorta
+    - Pulmonary veins
+    - Pulmonary artery
+    - Superior vena cava
+    correctAnswerIndex: 2
+  - id: heart_tf_101
+    organ: Heart
+    mode: 1
+    difficulty: 0
+    questionText: The left ventricle pumps blood to the body.
+    rationale: The left ventricle sends oxygenated blood into systemic circulation.
+    choices:
+    - True
+    - False
+    correctAnswerIndex: 0
+  - id: heart_tf_102
+    organ: Heart
+    mode: 1
+    difficulty: 0
+    questionText: The right atrium receives oxygen-rich blood from the lungs.
+    rationale: The right atrium receives deoxygenated blood from the body, not oxygen-rich
+      blood from the lungs.
+    choices:
+    - True
+    - False
+    correctAnswerIndex: 1
+  - id: heart_tf_103
+    organ: Heart
+    mode: 1
+    difficulty: 1
+    questionText: The mitral valve is found on the left side of the heart.
+    rationale: The mitral valve lies between the left atrium and left ventricle.
+    choices:
+    - True
+    - False
+    correctAnswerIndex: 0
+  - id: heart_tf_104
+    organ: Heart
+    mode: 1
+    difficulty: 1
+    questionText: The aorta carries blood to the lungs.
+    rationale: The aorta carries blood to the body; the pulmonary artery carries
+      blood to the lungs.
+    choices:
+    - True
+    - False
+    correctAnswerIndex: 1
+  - id: heart_tf_105
+    organ: Heart
+    mode: 1
+    difficulty: 2
+    questionText: The myocardium is the main muscular layer responsible for contraction.
+    rationale: The myocardium produces the pumping action of the heart.
+    choices:
+    - True
+    - False
+    correctAnswerIndex: 0
+  - id: heart_tf_106
+    organ: Heart
+    mode: 1
+    difficulty: 2
+    questionText: Pulmonary veins usually carry deoxygenated blood.
+    rationale: Pulmonary veins usually carry oxygenated blood from the lungs to the
+      heart.
+    choices:
+    - True
+    - False
+    correctAnswerIndex: 1
+  - id: lung_mcq_001
+    organ: Lungs
+    mode: 0
+    difficulty: 0
+    questionText: What is the primary function of the lungs?
+    rationale: The lungs perform gas exchange, bringing oxygen into the blood and
+      removing carbon dioxide.
+    choices:
+    - Gas exchange
+    - Pump blood
+    - Filter urine
+    - Digest food
+    correctAnswerIndex: 0
+  - id: lung_mcq_002
+    organ: Lungs
+    mode: 0
+    difficulty: 0
+    questionText: Which tiny air sacs in the lungs are the main site of gas exchange?
+    rationale: Alveoli are the microscopic sacs where oxygen and carbon dioxide are
+      exchanged.
+    choices:
+    - Bronchi
+    - Bronchioles
+    - Alveoli
+    - Pleura
+    correctAnswerIndex: 2
+  - id: lung_mcq_003
+    organ: Lungs
+    mode: 0
+    difficulty: 0
+    questionText: Which structure carries air from the larynx toward the bronchi?
+    rationale: The trachea is the airway that connects the upper airway to the bronchi.
+    choices:
+    - Esophagus
+    - Trachea
+    - Aorta
+    - Diaphragm
+    correctAnswerIndex: 1
+  - id: lung_mcq_009
+    organ: Lungs
+    mode: 0
+    difficulty: 0
+    questionText: What gas do the lungs bring into the body during breathing?
+    rationale: The lungs bring oxygen into the body during inhalation.
+    choices:
+    - Nitrogen
+    - Hydrogen
+    - Oxygen
+    - Chlorine
+    correctAnswerIndex: 2
+  - id: lung_mcq_010
+    organ: Lungs
+    mode: 0
+    difficulty: 0
+    questionText: Which structure is also called the windpipe?
+    rationale: The trachea is commonly called the windpipe.
+    choices:
+    - Esophagus
+    - Trachea
+    - Bronchiole
+    - Pleura
+    correctAnswerIndex: 1
+  - id: lung_mcq_011
+    organ: Lungs
+    mode: 0
+    difficulty: 0
+    questionText: How many lungs does a healthy person normally have?
+    rationale: Humans normally have two lungs.
+    choices:
+    - Two
+    - One
+    - Three
+    - Four
+    correctAnswerIndex: 0
+  - id: lung_mcq_012
+    organ: Lungs
+    mode: 0
+    difficulty: 0
+    questionText: Which process mainly occurs in the alveoli?
+    rationale: Gas exchange occurs across the alveolar walls.
+    choices:
+    - Blood clotting
+    - Food digestion
+    - Urine formation
+    - Gas exchange
+    correctAnswerIndex: 3
+  - id: lung_mcq_013
+    organ: Lungs
+    mode: 0
+    difficulty: 0
+    questionText: Which organ system includes the lungs?
+    rationale: The lungs belong to the respiratory system.
+    choices:
+    - Digestive system
+    - Respiratory system
+    - Urinary system
+    - Endocrine system
+    correctAnswerIndex: 1
+  - id: lung_mcq_014
+    organ: Lungs
+    mode: 0
+    difficulty: 0
+    questionText: Which gas is mainly removed from the blood by the lungs?
+    rationale: The lungs remove carbon dioxide during exhalation.
+    choices:
+    - Oxygen
+    - Helium
+    - Carbon dioxide
+    - Sodium
+    correctAnswerIndex: 2
+  - id: lung_mcq_004
+    organ: Lungs
+    mode: 0
+    difficulty: 1
+    questionText: Which muscle is the main muscle of inspiration?
+    rationale: The diaphragm contracts and moves downward during inspiration.
+    choices:
+    - Biceps
+    - Intercostal cartilage
+    - Rectus abdominis
+    - Diaphragm
+    correctAnswerIndex: 3
+  - id: lung_mcq_005
+    organ: Lungs
+    mode: 0
+    difficulty: 1
+    questionText: Which lung has three lobes?
+    rationale: The right lung has three lobes while the left lung has two.
+    choices:
+    - Right lung
+    - Left lung
+    - Both lungs
+    - Neither lung
+    correctAnswerIndex: 0
+  - id: lung_mcq_006
+    organ: Lungs
+    mode: 0
+    difficulty: 1
+    questionText: What is the main waste gas exhaled by the lungs?
+    rationale: Carbon dioxide is the primary waste gas removed from the blood by
+      the lungs.
+    choices:
+    - Nitrogen
+    - Carbon dioxide
+    - Hydrogen
+    - Ozone
+    correctAnswerIndex: 1
+  - id: lung_mcq_015
+    organ: Lungs
+    mode: 0
+    difficulty: 1
+    questionText: Which structure branches into smaller bronchioles?
+    rationale: The bronchi divide into progressively smaller bronchioles.
+    choices:
+    - Bronchi
+    - Alveoli
+    - Pleura
+    - Larynx
+    correctAnswerIndex: 0
+  - id: lung_mcq_016
+    organ: Lungs
+    mode: 0
+    difficulty: 1
+    questionText: Which side contains the lung with two lobes?
+    rationale: The left lung has two lobes to make room for the heart.
+    choices:
+    - Right side
+    - Left side
+    - Both sides
+    - Neither side
+    correctAnswerIndex: 1
+  - id: lung_mcq_017
+    organ: Lungs
+    mode: 0
+    difficulty: 1
+    questionText: What happens to the diaphragm during inhalation?
+    rationale: It contracts and moves downward, increasing thoracic volume.
+    choices:
+    - It relaxes upward
+    - It stops moving
+    - It contracts downward
+    - It closes the airway
+    correctAnswerIndex: 2
+  - id: lung_mcq_018
+    organ: Lungs
+    mode: 0
+    difficulty: 1
+    questionText: Which structure is lined by pleura?
+    rationale: The lungs are covered by pleural membranes.
+    choices:
+    - Liver
+    - Kidney
+    - Heart valves
+    - Lungs
+    correctAnswerIndex: 3
+  - id: lung_mcq_019
+    organ: Lungs
+    mode: 0
+    difficulty: 1
+    questionText: Which airway comes directly after the trachea?
+    rationale: The trachea divides into the primary bronchi.
+    choices:
+    - Bronchioles
+    - Primary bronchi
+    - Alveoli
+    - Nasal cavity
+    correctAnswerIndex: 1
+  - id: lung_mcq_020
+    organ: Lungs
+    mode: 0
+    difficulty: 1
+    questionText: Which structure helps expand the lungs by changing thoracic pressure?
+    rationale: The diaphragm is the major muscle responsible for breathing movements.
+    choices:
+    - Diaphragm
+    - Esophagus
+    - Pericardium
+    - Appendix
+    correctAnswerIndex: 0
+  - id: lung_tf_005
+    organ: Lungs
+    mode: 1
+    difficulty: 0
+    questionText: The lungs are located in the thoracic cavity.
+    rationale: The lungs occupy most of the thoracic cavity.
+    choices:
+    - True
+    - False
+    correctAnswerIndex: 0
+  - id: lung_tf_006
+    organ: Lungs
+    mode: 1
+    difficulty: 0
+    questionText: The trachea carries air toward the lungs.
+    rationale: The trachea conducts air from the upper airway to the bronchi.
+    choices:
+    - True
+    - False
+    correctAnswerIndex: 0
+  - id: lung_tf_007
+    organ: Lungs
+    mode: 1
+    difficulty: 0
+    questionText: The lungs are responsible for producing urine.
+    rationale: Urine is produced by the kidneys, not the lungs.
+    choices:
+    - True
+    - False
+    correctAnswerIndex: 1
+  - id: lung_tf_008
+    organ: Lungs
+    mode: 1
+    difficulty: 0
+    questionText: Alveoli are tiny sacs where gas exchange occurs.
+    rationale: Gas exchange happens mainly in the alveoli.
+    choices:
+    - True
+    - False
+    correctAnswerIndex: 0
+  - id: lung_tf_009
+    organ: Lungs
+    mode: 1
+    difficulty: 0
+    questionText: The right lung usually has three lobes.
+    rationale: The right lung has three lobes in normal anatomy.
+    choices:
+    - True
+    - False
+    correctAnswerIndex: 0
+  - id: lung_tf_010
+    organ: Lungs
+    mode: 1
+    difficulty: 0
+    questionText: The bronchi are part of the respiratory system.
+    rationale: The bronchi are major conducting airways.
+    choices:
+    - True
+    - False
+    correctAnswerIndex: 0
+  - id: lung_tf_011
+    organ: Lungs
+    mode: 1
+    difficulty: 1
+    questionText: The pleura helps reduce friction as the lungs move during breathing.
+    rationale: Pleural fluid and pleural membranes reduce friction.
+    choices:
+    - True
+    - False
+    correctAnswerIndex: 0
+  - id: lung_tf_012
+    organ: Lungs
+    mode: 1
+    difficulty: 1
+    questionText: Carbon dioxide is usually inhaled as the main useful gas.
+    rationale: Oxygen is the main useful inhaled gas, while carbon dioxide is exhaled.
+    choices:
+    - True
+    - False
+    correctAnswerIndex: 1
+  - id: lung_tf_013
+    organ: Lungs
+    mode: 1
+    difficulty: 1
+    questionText: The left lung is smaller partly because of the position of the
+      heart.
+    rationale: The cardiac notch makes the left lung smaller.
+    choices:
+    - True
+    - False
+    correctAnswerIndex: 0
+  - id: lung_tf_014
+    organ: Lungs
+    mode: 1
+    difficulty: 1
+    questionText: The diaphragm relaxes downward during inhalation.
+    rationale: It contracts downward during inhalation; relaxation is upward.
+    choices:
+    - True
+    - False
+    correctAnswerIndex: 1
+  - id: lung_tf_015
+    organ: Lungs
+    mode: 1
+    difficulty: 1
+    questionText: Primary bronchi branch from the trachea.
+    rationale: The trachea divides into right and left primary bronchi.
+    choices:
+    - True
+    - False
+    correctAnswerIndex: 0
+  - id: lung_tf_016
+    organ: Lungs
+    mode: 1
+    difficulty: 1
+    questionText: Gas exchange mainly occurs in the bronchi.
+    rationale: Gas exchange mainly occurs in the alveoli, not bronchi.
+    choices:
+    - True
+    - False
+    correctAnswerIndex: 1
+  - id: lung_mcq_007
+    organ: Lungs
+    mode: 0
+    difficulty: 2
+    questionText: Which membrane surrounds the lungs?
+    rationale: The pleura is the membrane that surrounds and protects the lungs.
+    choices:
+    - Peritoneum
+    - Pericardium
+    - Pleura
+    - Meninges
+    correctAnswerIndex: 2
+  - id: lung_mcq_008
+    organ: Lungs
+    mode: 0
+    difficulty: 2
+    questionText: Which structure branches directly from the trachea?
+    rationale: The trachea divides into the right and left primary bronchi.
+    choices:
+    - Primary bronchi
+    - Alveoli
+    - Pleural sacs
+    - Pulmonary veins
+    correctAnswerIndex: 0
+  - id: lung_tf_001
+    organ: Lungs
+    mode: 1
+    difficulty: 0
+    questionText: The alveoli are the main site of gas exchange in the lungs.
+    rationale: Gas exchange takes place across the thin walls of the alveoli and
+      surrounding capillaries.
+    choices:
+    - True
+    - False
+    correctAnswerIndex: 0
+  - id: lung_tf_002
+    organ: Lungs
+    mode: 1
+    difficulty: 0
+    questionText: The left lung is larger than the right lung.
+    rationale: The right lung is generally larger. The left lung is smaller to accommodate
+      the heart.
+    choices:
+    - True
+    - False
+    correctAnswerIndex: 1
+  - id: lung_tf_003
+    organ: Lungs
+    mode: 1
+    difficulty: 1
+    questionText: The diaphragm moves downward during inhalation.
+    rationale: During inhalation, the diaphragm contracts and descends, increasing
+      thoracic volume.
+    choices:
+    - True
+    - False
+    correctAnswerIndex: 0
+  - id: lung_tf_004
+    organ: Lungs
+    mode: 1
+    difficulty: 1
+    questionText: The bronchi carry food to the stomach.
+    rationale: The bronchi are air passages in the respiratory system, not part of
+      the digestive tract.
+    choices:
+    - True
+    - False
+    correctAnswerIndex: 1
+  - id: lung_case_001
+    organ: Lungs
+    mode: 2
+    difficulty: 1
+    questionText: A patient has impaired oxygen exchange due to fluid-filled air
+      sacs. Which structure is most directly affected?
+    rationale: Fluid in the alveoli interferes with oxygen and carbon dioxide exchange.
+    choices:
+    - Bronchi
+    - Trachea
+    - Alveoli
+    - Pharynx
+    correctAnswerIndex: 2
+  - id: lung_case_002
+    organ: Lungs
+    mode: 2
+    difficulty: 2
+    questionText: A stab wound causes air to enter the pleural space and collapse
+      part of a lung. Which membrane space is involved?
+    rationale: Air in the pleural space can lead to lung collapse because normal
+      negative pressure is lost.
+    choices:
+    - Pericardial space
+    - Pleural space
+    - Peritoneal space
+    - Cranial space
+    correctAnswerIndex: 1
+  - id: lung_case_003
+    organ: Lungs
+    mode: 2
+    difficulty: 1
+    questionText: A patient has difficulty with the main muscle of inspiration. Which
+      muscle is primarily involved?
+    rationale: The diaphragm is the main muscle of inspiration.
+    choices:
+    - Biceps
+    - Rectus femoris
+    - Diaphragm
+    - Masseter
+    correctAnswerIndex: 2
+  - id: lung_case_004
+    organ: Lungs
+    mode: 2
+    difficulty: 1
+    questionText: A patient has inflammation of the membrane covering the lungs.
+      Which membrane is affected?
+    rationale: The pleura covers the lungs and lines the thoracic cavity.
+    choices:
+    - Pericardium
+    - Pleura
+    - Peritoneum
+    - Meninges
+    correctAnswerIndex: 1
+  - id: lung_case_005
+    organ: Lungs
+    mode: 2
+    difficulty: 2
+    questionText: A patient has blockage where the trachea first divides. Which structures
+      are most directly affected next?
+    rationale: The trachea divides into the right and left primary bronchi.
+    choices:
+    - Primary bronchi
+    - Alveoli
+    - Pulmonary veins
+    - Nasal passages
+    correctAnswerIndex: 0
+  - id: lung_case_006
+    organ: Lungs
+    mode: 2
+    difficulty: 2
+    questionText: A patient has severe damage to alveolar walls. Which function is
+      most impaired?
+    rationale: Alveoli are essential for oxygen and carbon dioxide exchange.
+    choices:
+    - Food digestion
+    - Urine storage
+    - Bile production
+    - Gas exchange
+    correctAnswerIndex: 3
+  - id: lung_mcq_101
+    organ: Lungs
+    mode: 0
+    difficulty: 0
+    questionText: Which organ is mainly responsible for gas exchange?
+    rationale: The lungs perform gas exchange between air and blood.
+    choices:
+    - Heart
+    - Lungs
+    - Liver
+    - Kidney
+    correctAnswerIndex: 1
+  - id: lung_mcq_102
+    organ: Lungs
+    mode: 0
+    difficulty: 0
+    questionText: Which structure is known as the windpipe?
+    rationale: The trachea is commonly called the windpipe.
+    choices:
+    - Trachea
+    - Esophagus
+    - Bronchiole
+    - Alveolus
+    correctAnswerIndex: 0
+  - id: lung_mcq_103
+    organ: Lungs
+    mode: 0
+    difficulty: 1
+    questionText: "Which lung is smaller because of the heart\u2019s position?"
+    rationale: The left lung is smaller because of the cardiac notch.
+    choices:
+    - Right lung
+    - Both lungs
+    - Left lung
+    - Neither lung
+    correctAnswerIndex: 2
+  - id: lung_mcq_104
+    organ: Lungs
+    mode: 0
+    difficulty: 1
+    questionText: Which structure branches into bronchioles?
+    rationale: The bronchi divide into smaller bronchioles.
+    choices:
+    - Pleura
+    - Alveoli
+    - Diaphragm
+    - Bronchi
+    correctAnswerIndex: 3
+  - id: lung_mcq_105
+    organ: Lungs
+    mode: 0
+    difficulty: 2
+    questionText: Which membrane covers the lungs?
+    rationale: The pleura is the membrane associated with the lungs.
+    choices:
+    - Pericardium
+    - Pleura
+    - Peritoneum
+    - Meninges
+    correctAnswerIndex: 1
+  - id: lung_mcq_106
+    organ: Lungs
+    mode: 0
+    difficulty: 2
+    questionText: Which muscle moves downward during inhalation?
+    rationale: The diaphragm contracts and moves downward during inhalation.
+    choices:
+    - Diaphragm
+    - Biceps
+    - Deltoid
+    - Trapezius
+    correctAnswerIndex: 0
+  - id: lung_tf_101
+    organ: Lungs
+    mode: 1
+    difficulty: 0
+    questionText: The alveoli are tiny air sacs in the lungs.
+    rationale: Alveoli are microscopic sacs where gas exchange occurs.
+    choices:
+    - True
+    - False
+    correctAnswerIndex: 0
+  - id: lung_tf_102
+    organ: Lungs
+    mode: 1
+    difficulty: 0
+    questionText: The lungs are part of the digestive system.
+    rationale: The lungs belong to the respiratory system.
+    choices:
+    - True
+    - False
+    correctAnswerIndex: 1
+  - id: lung_tf_103
+    organ: Lungs
+    mode: 1
+    difficulty: 1
+    questionText: The right lung normally has three lobes.
+    rationale: The right lung has three lobes, while the left usually has two.
+    choices:
+    - True
+    - False
+    correctAnswerIndex: 0
+  - id: lung_tf_104
+    organ: Lungs
+    mode: 1
+    difficulty: 1
+    questionText: The diaphragm relaxes downward during inhalation.
+    rationale: The diaphragm contracts downward during inhalation.
+    choices:
+    - True
+    - False
+    correctAnswerIndex: 1
+  - id: lung_tf_105
+    organ: Lungs
+    mode: 1
+    difficulty: 2
+    questionText: Gas exchange mainly occurs in the alveoli.
+    rationale: The alveoli are the primary site of oxygen and carbon dioxide exchange.
+    choices:
+    - True
+    - False
+    correctAnswerIndex: 0
+  - id: lung_tf_106
+    organ: Lungs
+    mode: 1
+    difficulty: 2
+    questionText: The pleura is a valve inside the heart.
+    rationale: The pleura is a membrane associated with the lungs, not a heart valve.
+    choices:
+    - True
+    - False
+    correctAnswerIndex: 1
+  - id: kidney_mcq_101
+    organ: Kidney
+    mode: 0
+    difficulty: 0
+    questionText: Which organ helps filter waste from the blood?
+    rationale: The kidneys filter blood and remove waste products.
+    choices:
+    - Liver
+    - Lungs
+    - Kidney
+    - Stomach
+    correctAnswerIndex: 2
+  - id: kidney_mcq_102
+    organ: Kidney
+    mode: 0
+    difficulty: 0
+    questionText: What is the name of the tube that carries urine to the bladder?
+    rationale: The ureter carries urine from the kidney to the bladder.
+    choices:
+    - Urethra
+    - Ureter
+    - Aorta
+    - Esophagus
+    correctAnswerIndex: 1
+  - id: kidney_mcq_103
+    organ: Kidney
+    mode: 0
+    difficulty: 1
+    questionText: What is the functional unit of the kidney?
+    rationale: The nephron is the microscopic functional unit of the kidney.
+    choices:
+    - Nephron
+    - Neuron
+    - Alveolus
+    - Hepatocyte
+    correctAnswerIndex: 0
+  - id: kidney_mcq_104
+    organ: Kidney
+    mode: 0
+    difficulty: 1
+    questionText: Which structure stores urine before it leaves the body?
+    rationale: The urinary bladder stores urine before excretion.
+    choices:
+    - Kidney
+    - Ureter
+    - Renal pelvis
+    - Urinary bladder
+    correctAnswerIndex: 3
+  - id: kidney_mcq_105
+    organ: Kidney
+    mode: 0
+    difficulty: 2
+    questionText: Which blood vessel brings blood into the kidney for filtration?
+    rationale: The renal artery carries blood to the kidney.
+    choices:
+    - Renal vein
+    - Urethra
+    - Renal artery
+    - Inferior vena cava
+    correctAnswerIndex: 2
+  - id: kidney_mcq_106
+    organ: Kidney
+    mode: 0
+    difficulty: 2
+    questionText: Which part of the nephron is mainly responsible for initial filtration?
+    rationale: Initial filtration occurs in the glomerulus.
+    choices:
+    - Loop of Henle
+    - Glomerulus
+    - Collecting duct
+    - Ureter
+    correctAnswerIndex: 1
+  - id: kidney_tf_101
+    organ: Kidney
+    mode: 1
+    difficulty: 0
+    questionText: The kidneys help regulate fluid balance.
+    rationale: The kidneys regulate water, electrolytes, and waste removal.
+    choices:
+    - True
+    - False
+    correctAnswerIndex: 0
+  - id: kidney_tf_102
+    organ: Kidney
+    mode: 1
+    difficulty: 0
+    questionText: The urethra carries urine from the kidney to the bladder.
+    rationale: The ureter carries urine from kidney to bladder; the urethra carries
+      urine out of the body.
+    choices:
+    - True
+    - False
+    correctAnswerIndex: 1
+  - id: kidney_tf_103
+    organ: Kidney
+    mode: 1
+    difficulty: 1
+    questionText: The nephron is the functional unit of the kidney.
+    rationale: Each kidney contains many nephrons that filter blood.
+    choices:
+    - True
+    - False
+    correctAnswerIndex: 0
+  - id: kidney_tf_104
+    organ: Kidney
+    mode: 1
+    difficulty: 1
+    questionText: The kidneys are part of the respiratory system.
+    rationale: The kidneys are organs of the urinary system.
+    choices:
+    - True
+    - False
+    correctAnswerIndex: 1
+  - id: kidney_tf_105
+    organ: Kidney
+    mode: 1
+    difficulty: 2
+    questionText: The renal artery usually carries blood into the kidney.
+    rationale: Blood enters the kidney through the renal artery.
+    choices:
+    - True
+    - False
+    correctAnswerIndex: 0
+  - id: kidney_tf_106
+    organ: Kidney
+    mode: 1
+    difficulty: 2
+    questionText: Creatinine is unrelated to kidney function assessment.
+    rationale: Creatinine is commonly used to assess kidney function.
+    choices:
+    - True
+    - False
+    correctAnswerIndex: 1
+  - id: kidney_mcq_001
+    organ: Kidney
+    mode: 0
+    difficulty: 0
+    questionText: What is the main function of the kidneys?
+    rationale: The kidneys filter blood, remove wastes, and regulate fluid and electrolyte
+      balance.
+    choices:
+    - Produce bile
+    - Exchange gases
+    - Pump blood
+    - Filter blood and form urine
+    correctAnswerIndex: 3
+  - id: kidney_mcq_002
+    organ: Kidney
+    mode: 0
+    difficulty: 0
+    questionText: What tube carries urine from the kidney to the bladder?
+    rationale: The ureter carries urine from each kidney to the urinary bladder.
+    choices:
+    - Ureter
+    - Urethra
+    - Aorta
+    - Esophagus
+    correctAnswerIndex: 0
+  - id: kidney_mcq_003
+    organ: Kidney
+    mode: 0
+    difficulty: 0
+    questionText: What is the functional unit of the kidney?
+    rationale: The nephron is the microscopic functional unit that filters blood
+      and forms urine.
+    choices:
+    - Neuron
+    - Nephron
+    - Alveolus
+    - Hepatocyte
+    correctAnswerIndex: 1
+  - id: kidney_mcq_004
+    organ: Kidney
+    mode: 0
+    difficulty: 1
+    questionText: Which structure stores urine before excretion?
+    rationale: The urinary bladder stores urine until voiding occurs.
+    choices:
+    - Kidney
+    - Ureter
+    - Urinary bladder
+    - Urethra
+    correctAnswerIndex: 2
+  - id: kidney_mcq_005
+    organ: Kidney
+    mode: 0
+    difficulty: 1
+    questionText: Which substance level is commonly used to help assess kidney function?
+    rationale: Creatinine is commonly used in assessing renal function.
+    choices:
+    - Bilirubin
+    - Creatinine
+    - Hemoglobin
+    - Amylase
+    correctAnswerIndex: 1
+  - id: kidney_mcq_006
+    organ: Kidney
+    mode: 0
+    difficulty: 1
+    questionText: Which structure carries urine out of the body?
+    rationale: The urethra carries urine from the bladder to the outside of the body.
+    choices:
+    - Ureter
+    - Renal artery
+    - Renal vein
+    - Urethra
+    correctAnswerIndex: 3
+  - id: kidney_mcq_007
+    organ: Kidney
+    mode: 0
+    difficulty: 2
+    questionText: Which part of the nephron is responsible for initial blood filtration?
+    rationale: Blood filtration begins in the glomerulus.
+    choices:
+    - Glomerulus
+    - Loop of Henle
+    - Collecting duct
+    - Ureter
+    correctAnswerIndex: 0
+  - id: kidney_mcq_008
+    organ: Kidney
+    mode: 0
+    difficulty: 2
+    questionText: Which blood vessel brings unfiltered blood into the kidney?
+    rationale: The renal artery carries blood to the kidney for filtration.
+    choices:
+    - Renal vein
+    - Ureter
+    - Renal artery
+    - Inferior vena cava
+    correctAnswerIndex: 2
+  - id: kidney_tf_001
+    organ: Kidney
+    mode: 1
+    difficulty: 0
+    questionText: The kidneys help regulate fluid and electrolyte balance.
+    rationale: The kidneys are essential in maintaining fluid volume and electrolyte
+      levels.
+    choices:
+    - True
+    - False
+    correctAnswerIndex: 0
+  - id: kidney_tf_002
+    organ: Kidney
+    mode: 1
+    difficulty: 0
+    questionText: The urethra carries urine from the kidney to the bladder.
+    rationale: The ureter carries urine from kidney to bladder. The urethra carries
+      urine from bladder to outside.
+    choices:
+    - True
+    - False
+    correctAnswerIndex: 1
+  - id: kidney_tf_003
+    organ: Kidney
+    mode: 1
+    difficulty: 1
+    questionText: The nephron is the functional unit of the kidney.
+    rationale: Each kidney contains many nephrons that filter blood and form urine.
+    choices:
+    - True
+    - False
+    correctAnswerIndex: 0
+  - id: kidney_tf_004
+    organ: Kidney
+    mode: 1
+    difficulty: 1
+    questionText: The kidneys are part of the respiratory system.
+    rationale: The kidneys belong to the urinary system.
+    choices:
+    - True
+    - False
+    correctAnswerIndex: 1
+  - id: kidney_case_001
+    organ: Kidney
+    mode: 2
+    difficulty: 1
+    questionText: A patient has low urine output and rising creatinine. Which organ
+      is most likely affected?
+    rationale: Low urine output and elevated creatinine strongly suggest impaired
+      kidney function.
+    choices:
+    - Liver
+    - Heart
+    - Kidney
+    - Lungs
+    correctAnswerIndex: 2
+  - id: kidney_case_002
+    organ: Kidney
+    mode: 2
+    difficulty: 2
+    questionText: A patient has obstruction in the tube that connects the kidney
+      to the bladder. Which structure is blocked?
+    rationale: The ureter transports urine from kidney to bladder.
+    choices:
+    - Urethra
+    - Ureter
+    - Nephron
+    - Renal cortex
+    correctAnswerIndex: 1
+  - id: liver_mcq_101
+    organ: Liver
+    mode: 0
+    difficulty: 0
+    questionText: Which organ produces bile?
+    rationale: The liver produces bile to help digest fats.
+    choices:
+    - Liver
+    - Kidney
+    - Heart
+    - Lungs
+    correctAnswerIndex: 0
+  - id: liver_mcq_102
+    organ: Liver
+    mode: 0
+    difficulty: 0
+    questionText: Where is the liver located mainly?
+    rationale: The liver is mainly found in the right upper abdomen.
+    choices:
+    - Pelvic cavity
+    - Left lower abdomen
+    - Right upper abdomen
+    - Cranial cavity
+    correctAnswerIndex: 2
+  - id: liver_mcq_103
+    organ: Liver
+    mode: 0
+    difficulty: 1
+    questionText: Bile mainly helps digest which nutrient?
+    rationale: Bile helps emulsify fats for digestion.
+    choices:
+    - Protein
+    - Fat
+    - Water
+    - Minerals
+    correctAnswerIndex: 1
+  - id: liver_mcq_104
+    organ: Liver
+    mode: 0
+    difficulty: 1
+    questionText: Which organ stores bile produced by the liver?
+    rationale: The gallbladder stores and concentrates bile.
+    choices:
+    - Pancreas
+    - Stomach
+    - Spleen
+    - Gallbladder
+    correctAnswerIndex: 3
+  - id: liver_mcq_105
+    organ: Liver
+    mode: 0
+    difficulty: 2
+    questionText: Which vessel carries nutrient-rich blood from the intestines to
+      the liver?
+    rationale: The hepatic portal vein carries nutrient-rich blood to the liver.
+    choices:
+    - Aorta
+    - Renal artery
+    - Hepatic portal vein
+    - Pulmonary vein
+    correctAnswerIndex: 2
+  - id: liver_mcq_106
+    organ: Liver
+    mode: 0
+    difficulty: 2
+    questionText: Which function is strongly associated with the liver?
+    rationale: The liver has a major role in detoxification and metabolism.
+    choices:
+    - Gas exchange
+    - Detoxification
+    - Urine storage
+    - Heartbeat initiation
+    correctAnswerIndex: 1
+  - id: liver_tf_101
+    organ: Liver
+    mode: 1
+    difficulty: 0
+    questionText: The liver produces bile.
+    rationale: Bile is produced by the liver and helps digest fats.
+    choices:
+    - True
+    - False
+    correctAnswerIndex: 0
+  - id: liver_tf_102
+    organ: Liver
+    mode: 1
+    difficulty: 0
+    questionText: The liver is the main organ for urine storage.
+    rationale: Urine is stored in the urinary bladder, not the liver.
+    choices:
+    - True
+    - False
+    correctAnswerIndex: 1
+  - id: liver_tf_103
+    organ: Liver
+    mode: 1
+    difficulty: 1
+    questionText: The liver plays a role in metabolism.
+    rationale: The liver helps process nutrients and regulate metabolism.
+    choices:
+    - True
+    - False
+    correctAnswerIndex: 0
+  - id: liver_tf_104
+    organ: Liver
+    mode: 1
+    difficulty: 1
+    questionText: The liver is located mainly in the left lower abdomen.
+    rationale: The liver is mainly in the right upper abdomen.
+    choices:
+    - True
+    - False
+    correctAnswerIndex: 1
+  - id: liver_tf_105
+    organ: Liver
+    mode: 1
+    difficulty: 2
+    questionText: The hepatic portal vein carries blood to the liver from digestive
+      organs.
+    rationale: This vessel transports nutrient-rich blood from the digestive tract
+      to the liver.
+    choices:
+    - True
+    - False
+    correctAnswerIndex: 0
+  - id: liver_tf_106
+    organ: Liver
+    mode: 1
+    difficulty: 2
+    questionText: Bile mainly digests carbohydrates.
+    rationale: Bile mainly helps emulsify fats, not carbohydrates.
+    choices:
+    - True
+    - False
+    correctAnswerIndex: 1
+  - id: liver_mcq_001
+    organ: Liver
+    mode: 0
+    difficulty: 0
+    questionText: What is a major function of the liver?
+    rationale: The liver performs many functions including bile production, detoxification,
+      and metabolism.
+    choices:
+    - Pump blood
+    - Store urine
+    - Produce bile
+    - Exchange oxygen
+    correctAnswerIndex: 2
+  - id: liver_mcq_002
+    organ: Liver
+    mode: 0
+    difficulty: 0
+    questionText: Where is the liver located primarily?
+    rationale: The liver is located mainly in the right upper quadrant of the abdomen.
+    choices:
+    - Right upper abdomen
+    - Left lower abdomen
+    - Pelvic cavity
+    - Thoracic cavity
+    correctAnswerIndex: 0
+  - id: liver_mcq_003
+    organ: Liver
+    mode: 0
+    difficulty: 1
+    questionText: Bile produced by the liver helps in the digestion of which nutrient?
+    rationale: Bile emulsifies fats to aid their digestion and absorption.
+    choices:
+    - Protein
+    - Fat
+    - Water
+    - Minerals
+    correctAnswerIndex: 1
+  - id: liver_mcq_004
+    organ: Liver
+    mode: 0
+    difficulty: 1
+    questionText: Which organ stores and concentrates bile?
+    rationale: The gallbladder stores and concentrates bile produced by the liver.
+    choices:
+    - Pancreas
+    - Stomach
+    - Spleen
+    - Gallbladder
+    correctAnswerIndex: 3
+  - id: liver_mcq_005
+    organ: Liver
+    mode: 0
+    difficulty: 2
+    questionText: Which blood vessel carries nutrient-rich blood from the digestive
+      tract to the liver?
+    rationale: The hepatic portal vein carries nutrient-rich blood from the digestive
+      organs to the liver.
+    choices:
+    - Hepatic artery
+    - Aorta
+    - Hepatic portal vein
+    - Inferior vena cava
+    correctAnswerIndex: 2
+  - id: liver_mcq_006
+    organ: Liver
+    mode: 0
+    difficulty: 2
+    questionText: Which statement best describes detoxification by the liver?
+    rationale: The liver processes and helps remove harmful substances from the bloodstream.
+    choices:
+    - It modifies and neutralizes harmful substances
+    - It stores oxygen
+    - It produces urine
+    - It initiates heartbeats
+    correctAnswerIndex: 0
+  - id: liver_tf_001
+    organ: Liver
+    mode: 1
+    difficulty: 0
+    questionText: The liver produces bile.
+    rationale: Bile is produced by the liver and aids in fat digestion.
+    choices:
+    - True
+    - False
+    correctAnswerIndex: 0
+  - id: liver_tf_002
+    organ: Liver
+    mode: 1
+    difficulty: 0
+    questionText: The liver is the main organ that stores urine.
+    rationale: Urine is stored in the urinary bladder, not the liver.
+    choices:
+    - True
+    - False
+    correctAnswerIndex: 1
+  - id: liver_tf_003
+    organ: Liver
+    mode: 1
+    difficulty: 1
+    questionText: The liver plays a role in metabolism and detoxification.
+    rationale: The liver is a major organ for metabolism, storage, and detoxification.
+    choices:
+    - True
+    - False
+    correctAnswerIndex: 0
+  - id: liver_tf_004
+    organ: Liver
+    mode: 1
+    difficulty: 1
+    questionText: Bile mainly helps digest carbohydrates.
+    rationale: Bile mainly helps emulsify fats, not carbohydrates.
+    choices:
+    - True
+    - False
+    correctAnswerIndex: 1
+  - id: liver_case_001
+    organ: Liver
+    mode: 2
+    difficulty: 1
+    questionText: A patient has impaired bile production. Digestion of which nutrient
+      is most affected?
+    rationale: Bile is important for digestion and absorption of fats.
+    choices:
+    - Protein
+    - Fat
+    - Water
+    - Sodium
+    correctAnswerIndex: 1
+  - id: liver_case_002
+    organ: Liver
+    mode: 2
+    difficulty: 2
+    questionText: A patient has disease affecting detoxification of substances in
+      the blood. Which organ is most directly involved?
+    rationale: The liver is the main organ responsible for detoxification.
+    choices:
+    - Liver
+    - Kidney
+    - Stomach
+    - Lung
+    correctAnswerIndex: 0
+  - id: stomach_mcq_101
+    organ: Stomach
+    mode: 0
+    difficulty: 0
+    questionText: Which organ begins mechanical and chemical digestion of food?
+    rationale: The stomach stores food and begins digestion.
+    choices:
+    - Kidney
+    - Stomach
+    - Lung
+    - Heart
+    correctAnswerIndex: 1
+  - id: stomach_mcq_102
+    organ: Stomach
+    mode: 0
+    difficulty: 0
+    questionText: Which acid is found in the stomach?
+    rationale: Hydrochloric acid helps in digestion in the stomach.
+    choices:
+    - Hydrochloric acid
+    - Sulfuric acid
+    - Nitric acid
+    - Acetic acid
+    correctAnswerIndex: 0
+  - id: stomach_mcq_103
+    organ: Stomach
+    mode: 0
+    difficulty: 1
+    questionText: Which enzyme begins protein digestion in the stomach?
+    rationale: Pepsin is one of the main enzymes involved in protein digestion in
+      the stomach.
+    choices:
+    - Amylase
+    - Lipase
+    - Pepsin
+    - Trypsin
+    correctAnswerIndex: 2
+  - id: stomach_mcq_104
+    organ: Stomach
+    mode: 0
+    difficulty: 1
+    questionText: Food enters the stomach from which structure?
+    rationale: The esophagus transports food into the stomach.
+    choices:
+    - Duodenum
+    - Jejunum
+    - Ileum
+    - Esophagus
+    correctAnswerIndex: 3
+  - id: stomach_mcq_105
+    organ: Stomach
+    mode: 0
+    difficulty: 2
+    questionText: What is the semi-liquid mixture formed in the stomach called?
+    rationale: Chyme is the partially digested semi-fluid mass in the stomach.
+    choices:
+    - Bolus
+    - Chyme
+    - Bile
+    - Plasma
+    correctAnswerIndex: 1
+  - id: stomach_mcq_106
+    organ: Stomach
+    mode: 0
+    difficulty: 2
+    questionText: Which part of the digestive tract follows the stomach?
+    rationale: The duodenum is the first part of the small intestine after the stomach.
+    choices:
+    - Duodenum
+    - Rectum
+    - Colon
+    - Esophagus
+    correctAnswerIndex: 0
+  - id: stomach_tf_101
+    organ: Stomach
+    mode: 1
+    difficulty: 0
+    questionText: The stomach is part of the digestive system.
+    rationale: The stomach is a major digestive organ.
+    choices:
+    - True
+    - False
+    correctAnswerIndex: 0
+  - id: stomach_tf_102
+    organ: Stomach
+    mode: 1
+    difficulty: 0
+    questionText: The stomach is the main site of gas exchange.
+    rationale: Gas exchange occurs in the lungs, not in the stomach.
+    choices:
+    - True
+    - False
+    correctAnswerIndex: 1
+  - id: stomach_tf_103
+    organ: Stomach
+    mode: 1
+    difficulty: 1
+    questionText: Pepsin helps digest proteins in the stomach.
+    rationale: Pepsin is a digestive enzyme involved in protein breakdown.
+    choices:
+    - True
+    - False
+    correctAnswerIndex: 0
+  - id: stomach_tf_104
+    organ: Stomach
+    mode: 1
+    difficulty: 1
+    questionText: Food normally enters the stomach from the trachea.
+    rationale: Food enters through the esophagus, not the trachea.
+    choices:
+    - True
+    - False
+    correctAnswerIndex: 1
+  - id: stomach_tf_105
+    organ: Stomach
+    mode: 1
+    difficulty: 2
+    questionText: Hydrochloric acid helps create an acidic environment in the stomach.
+    rationale: The acidic environment supports digestion and enzyme activity.
+    choices:
+    - True
+    - False
+    correctAnswerIndex: 0
+  - id: stomach_tf_106
+    organ: Stomach
+    mode: 1
+    difficulty: 2
+    questionText: The stomach stores urine before excretion.
+    rationale: Urine is stored in the bladder, not the stomach.
+    choices:
+    - True
+    - False
+    correctAnswerIndex: 1
+  - id: stomach_mcq_001
+    organ: Stomach
+    mode: 0
+    difficulty: 0
+    questionText: What is the main function of the stomach?
+    rationale: The stomach stores food temporarily and begins mechanical and chemical
+      digestion.
+    choices:
+    - Filter blood
+    - Produce urine
+    - Digest food
+    - Exchange gases
+    correctAnswerIndex: 2
+  - id: stomach_mcq_002
+    organ: Stomach
+    mode: 0
+    difficulty: 0
+    questionText: Which acid is secreted in the stomach?
+    rationale: Hydrochloric acid is secreted by the stomach to aid digestion.
+    choices:
+    - Hydrochloric acid
+    - Acetic acid
+    - Carbonic acid
+    - Lactic acid
+    correctAnswerIndex: 0
+  - id: stomach_mcq_003
+    organ: Stomach
+    mode: 0
+    difficulty: 1
+    questionText: Which substance in the stomach begins protein digestion?
+    rationale: Pepsin is an enzyme in the stomach that starts digestion of proteins.
+    choices:
+    - Amylase
+    - Pepsin
+    - Lipase
+    - Trypsin
+    correctAnswerIndex: 1
+  - id: stomach_mcq_004
+    organ: Stomach
+    mode: 0
+    difficulty: 1
+    questionText: The stomach connects superiorly to which structure?
+    rationale: Food enters the stomach from the esophagus.
+    choices:
+    - Duodenum
+    - Jejunum
+    - Ileum
+    - Esophagus
+    correctAnswerIndex: 3
+  - id: stomach_mcq_005
+    organ: Stomach
+    mode: 0
+    difficulty: 2
+    questionText: What is the semi-liquid mixture of partially digested food in the
+      stomach called?
+    rationale: Chyme is the semi-fluid mass formed in the stomach during digestion.
+    choices:
+    - Bile
+    - Bolus
+    - Chyme
+    - Plasma
+    correctAnswerIndex: 2
+  - id: stomach_tf_001
+    organ: Stomach
+    mode: 1
+    difficulty: 0
+    questionText: The stomach is part of the digestive system.
+    rationale: The stomach is a major digestive organ.
+    choices:
+    - True
+    - False
+    correctAnswerIndex: 0
+  - id: stomach_tf_002
+    organ: Stomach
+    mode: 1
+    difficulty: 0
+    questionText: The stomach is the main site of water reabsorption.
+    rationale: Most water reabsorption occurs in the intestines, especially the large
+      intestine.
+    choices:
+    - True
+    - False
+    correctAnswerIndex: 1
+  - id: stomach_tf_003
+    organ: Stomach
+    mode: 1
+    difficulty: 1
+    questionText: Pepsin helps break down proteins in the stomach.
+    rationale: Pepsin is an important enzyme for protein digestion in the stomach.
+    choices:
+    - True
+    - False
+    correctAnswerIndex: 0
+  - id: stomach_tf_004
+    organ: Stomach
+    mode: 1
+    difficulty: 1
+    questionText: The stomach receives food directly from the trachea.
+    rationale: Food passes through the esophagus, not the trachea, into the stomach.
+    choices:
+    - True
+    - False
+    correctAnswerIndex: 1
+  - id: stomach_case_001
+    organ: Stomach
+    mode: 2
+    difficulty: 1
+    questionText: A patient has irritation of the stomach lining from excessive acid.
+      Which organ is directly affected?
+    rationale: Excessive acid can irritate the gastric mucosa of the stomach.
+    choices:
+    - Liver
+    - Stomach
+    - Kidney
+    - Heart
+    correctAnswerIndex: 1
+  - id: stomach_case_002
+    organ: Stomach
+    mode: 2
+    difficulty: 2
+    questionText: A patient has impaired protein digestion in the stomach due to
+      low pepsin activity. Which digestive process is reduced?
+    rationale: Pepsin specifically helps digest proteins in the stomach.
+    choices:
+    - Protein digestion
+    - Fat emulsification
+    - Gas exchange
+    - Urine concentration
+    correctAnswerIndex: 0
+  - id: intestine_mcq_101
+    organ: Intestines
+    mode: 0
+    difficulty: 0
+    questionText: Which part of the digestive tract absorbs most nutrients?
+    rationale: Most nutrient absorption occurs in the small intestine.
+    choices:
+    - Small intestine
+    - Large intestine
+    - Esophagus
+    - Rectum
+    correctAnswerIndex: 0
+  - id: intestine_mcq_102
+    organ: Intestines
+    mode: 0
+    difficulty: 0
+    questionText: Which part of the bowel mainly absorbs water?
+    rationale: The large intestine absorbs water and helps form feces.
+    choices:
+    - Small intestine
+    - Large intestine
+    - Stomach
+    - Liver
+    correctAnswerIndex: 1
+  - id: intestine_mcq_103
+    organ: Intestines
+    mode: 0
+    difficulty: 1
+    questionText: Which is the first part of the small intestine?
+    rationale: The duodenum is the first part of the small intestine.
+    choices:
+    - Jejunum
+    - Ileum
+    - Duodenum
+    - Colon
+    correctAnswerIndex: 2
+  - id: intestine_mcq_104
+    organ: Intestines
+    mode: 0
+    difficulty: 1
+    questionText: Which structures increase surface area for absorption?
+    rationale: Villi help increase surface area in the small intestine.
+    choices:
+    - Alveoli
+    - Bronchi
+    - Nephrons
+    - Villi
+    correctAnswerIndex: 3
+  - id: intestine_mcq_105
+    organ: Intestines
+    mode: 0
+    difficulty: 2
+    questionText: Which part of the large intestine is attached to the appendix?
+    rationale: The appendix is attached to the cecum.
+    choices:
+    - Cecum
+    - Rectum
+    - Sigmoid colon
+    - Jejunum
+    correctAnswerIndex: 0
+  - id: intestine_mcq_106
+    organ: Intestines
+    mode: 0
+    difficulty: 2
+    questionText: Which section follows the stomach in the digestive tract?
+    rationale: The duodenum comes after the stomach.
+    choices:
+    - Colon
+    - Duodenum
+    - Rectum
+    - Appendix
+    correctAnswerIndex: 1
+  - id: intestine_tf_101
+    organ: Intestines
+    mode: 1
+    difficulty: 0
+    questionText: Most nutrient absorption occurs in the small intestine.
+    rationale: The small intestine is the primary site of nutrient absorption.
+    choices:
+    - True
+    - False
+    correctAnswerIndex: 0
+  - id: intestine_tf_102
+    organ: Intestines
+    mode: 1
+    difficulty: 0
+    questionText: The large intestine is the main site of gas exchange.
+    rationale: Gas exchange occurs in the lungs, not the intestines.
+    choices:
+    - True
+    - False
+    correctAnswerIndex: 1
+  - id: intestine_tf_103
+    organ: Intestines
+    mode: 1
+    difficulty: 1
+    questionText: Villi increase absorptive surface area.
+    rationale: Villi help increase the surface area available for nutrient absorption.
+    choices:
+    - True
+    - False
+    correctAnswerIndex: 0
+  - id: intestine_tf_104
+    organ: Intestines
+    mode: 1
+    difficulty: 1
+    questionText: The duodenum is part of the large intestine.
+    rationale: The duodenum is part of the small intestine.
+    choices:
+    - True
+    - False
+    correctAnswerIndex: 1
+  - id: intestine_tf_105
+    organ: Intestines
+    mode: 1
+    difficulty: 2
+    questionText: The large intestine helps absorb water.
+    rationale: Water absorption is one of the major functions of the large intestine.
+    choices:
+    - True
+    - False
+    correctAnswerIndex: 0
+  - id: intestine_tf_106
+    organ: Intestines
+    mode: 1
+    difficulty: 2
+    questionText: The appendix is attached to the liver.
+    rationale: The appendix is attached to the cecum, not the liver.
+    choices:
+    - True
+    - False
+    correctAnswerIndex: 1
+  - id: intestine_mcq_001
+    organ: Intestines
+    mode: 0
+    difficulty: 0
+    questionText: Which part of the digestive tract absorbs most nutrients?
+    rationale: Most nutrient absorption occurs in the small intestine.
+    choices:
+    - Small intestine
+    - Large intestine
+    - Esophagus
+    - Rectum
+    correctAnswerIndex: 0
+  - id: intestine_mcq_002
+    organ: Intestines
+    mode: 0
+    difficulty: 0
+    questionText: Which part of the intestine is mainly involved in water absorption?
+    rationale: The large intestine absorbs water and helps form feces.
+    choices:
+    - Small intestine
+    - Large intestine
+    - Stomach
+    - Gallbladder
+    correctAnswerIndex: 1
+  - id: intestine_mcq_003
+    organ: Intestines
+    mode: 0
+    difficulty: 1
+    questionText: Which is the first part of the small intestine?
+    rationale: The duodenum is the first section of the small intestine.
+    choices:
+    - Jejunum
+    - Ileum
+    - Duodenum
+    - Cecum
+    correctAnswerIndex: 2
+  - id: intestine_mcq_004
+    organ: Intestines
+    mode: 0
+    difficulty: 1
+    questionText: Which structure increases surface area for absorption in the small
+      intestine?
+    rationale: Villi increase the surface area available for absorption.
+    choices:
+    - Alveoli
+    - Glomeruli
+    - Bronchioles
+    - Villi
+    correctAnswerIndex: 3
+  - id: intestine_mcq_005
+    organ: Intestines
+    mode: 0
+    difficulty: 2
+    questionText: Which part of the digestive tract connects the stomach to the small
+      intestine?
+    rationale: The pyloric end of the stomach opens into the duodenum, the first
+      part of the small intestine.
+    choices:
+    - Rectum
+    - Duodenum
+    - Colon
+    - Cecum
+    correctAnswerIndex: 1
+  - id: intestine_mcq_006
+    organ: Intestines
+    mode: 0
+    difficulty: 2
+    questionText: Which segment of the large intestine is commonly associated with
+      the appendix?
+    rationale: The appendix is attached to the cecum.
+    choices:
+    - Cecum
+    - Sigmoid colon
+    - Rectum
+    - Jejunum
+    correctAnswerIndex: 0
+  - id: intestine_tf_001
+    organ: Intestines
+    mode: 1
+    difficulty: 0
+    questionText: Most nutrient absorption occurs in the small intestine.
+    rationale: The small intestine is the main site of nutrient absorption.
+    choices:
+    - True
+    - False
+    correctAnswerIndex: 0
+  - id: intestine_tf_002
+    organ: Intestines
+    mode: 1
+    difficulty: 0
+    questionText: The large intestine is the primary site of oxygen exchange.
+    rationale: Oxygen exchange happens in the lungs, not in the intestines.
+    choices:
+    - True
+    - False
+    correctAnswerIndex: 1
+  - id: intestine_tf_003
+    organ: Intestines
+    mode: 1
+    difficulty: 1
+    questionText: Villi help increase the absorptive surface area of the small intestine.
+    rationale: Villi and microvilli greatly increase absorptive area.
+    choices:
+    - True
+    - False
+    correctAnswerIndex: 0
+  - id: intestine_tf_004
+    organ: Intestines
+    mode: 1
+    difficulty: 1
+    questionText: The duodenum is part of the large intestine.
+    rationale: The duodenum is the first part of the small intestine.
+    choices:
+    - True
+    - False
+    correctAnswerIndex: 1
+  - id: intestine_case_001
+    organ: Intestines
+    mode: 2
+    difficulty: 1
+    questionText: A patient has poor nutrient absorption due to disease affecting
+      intestinal villi. Which organ region is most affected?
+    rationale: Villi are found in the small intestine and are essential for nutrient
+      absorption.
+    choices:
+    - Small intestine
+    - Large intestine
+    - Esophagus
+    - Rectum
+    correctAnswerIndex: 0
+  - id: intestine_case_002
+    organ: Intestines
+    mode: 2
+    difficulty: 2
+    questionText: A patient has severe dehydration related to reduced water absorption
+      in the bowel. Which area is most directly involved?
+    rationale: The large intestine is important for water absorption.
+    choices:
+    - Stomach
+    - Liver
+    - Large intestine
+    - Gallbladder
+    correctAnswerIndex: 2
+  - id: gen_mcq_101
+    organ: General
+    mode: 0
+    difficulty: 0
+    questionText: Which body cavity contains the heart and lungs?
+    rationale: The thoracic cavity contains the heart and lungs.
+    choices:
+    - Abdominal cavity
+    - Pelvic cavity
+    - Thoracic cavity
+    - Cranial cavity
+    correctAnswerIndex: 2
+  - id: gen_mcq_102
+    organ: General
+    mode: 0
+    difficulty: 1
+    questionText: Which term means closer to the point of attachment?
+    rationale: Proximal means closer to the point of origin or attachment.
+    choices:
+    - Distal
+    - Proximal
+    - Superior
+    - Posterior
+    correctAnswerIndex: 1
+  - id: gen_mcq_103
+    organ: General
+    mode: 0
+    difficulty: 2
+    questionText: Which plane divides the body into upper and lower parts?
+    rationale: The transverse plane divides the body into superior and inferior parts.
+    choices:
+    - Transverse plane
+    - Sagittal plane
+    - Frontal plane
+    - Oblique plane
+    correctAnswerIndex: 0
+  - id: gen_tf_101
+    organ: General
+    mode: 1
+    difficulty: 0
+    questionText: The thoracic cavity contains the lungs.
+    rationale: The lungs are located in the thoracic cavity.
+    choices:
+    - True
+    - False
+    correctAnswerIndex: 0
+  - id: gen_tf_102
+    organ: General
+    mode: 1
+    difficulty: 1
+    questionText: Distal means nearer to the trunk.
+    rationale: Distal means farther from the trunk or point of attachment.
+    choices:
+    - True
+    - False
+    correctAnswerIndex: 1
+  - id: gen_tf_103
+    organ: General
+    mode: 1
+    difficulty: 2
+    questionText: The anatomical position includes palms facing forward.
+    rationale: In anatomical position, the body is upright with palms forward.
+    choices:
+    - True
+    - False
+    correctAnswerIndex: 0
+  - id: gen_mcq_001
+    organ: General
+    mode: 0
+    difficulty: 0
+    questionText: Which body system transports oxygen, nutrients, and wastes throughout
+      the body?
+    rationale: The circulatory or cardiovascular system transports blood and dissolved
+      materials throughout the body.
+    choices:
+    - Digestive system
+    - Circulatory system
+    - Nervous system
+    - Urinary system
+    correctAnswerIndex: 1
+  - id: gen_mcq_002
+    organ: General
+    mode: 0
+    difficulty: 0
+    questionText: Which body cavity contains the lungs?
+    rationale: The lungs are located in the thoracic cavity.
+    choices:
+    - Pelvic cavity
+    - Abdominal cavity
+    - Thoracic cavity
+    - Cranial cavity
+    correctAnswerIndex: 2
+  - id: gen_mcq_003
+    organ: General
+    mode: 0
+    difficulty: 0
+    questionText: Which body cavity contains the urinary bladder?
+    rationale: The urinary bladder is located in the pelvic cavity.
+    choices:
+    - Thoracic cavity
+    - Cranial cavity
+    - Spinal cavity
+    - Pelvic cavity
+    correctAnswerIndex: 3
+  - id: gen_mcq_004
+    organ: General
+    mode: 0
+    difficulty: 1
+    questionText: Which term means toward the head?
+    rationale: Superior means toward the head or upper part of the body.
+    choices:
+    - Superior
+    - Inferior
+    - Distal
+    - Posterior
+    correctAnswerIndex: 0
+  - id: gen_mcq_005
+    organ: General
+    mode: 0
+    difficulty: 1
+    questionText: Which term means farther from the point of attachment?
+    rationale: Distal means farther from the point of origin or attachment.
+    choices:
+    - Medial
+    - Proximal
+    - Distal
+    - Superficial
+    correctAnswerIndex: 2
+  - id: gen_mcq_006
+    organ: General
+    mode: 0
+    difficulty: 1
+    questionText: Which position is commonly used as the standard anatomical reference?
+    rationale: The anatomical position is the standard reference position used in
+      anatomy.
+    choices:
+    - Prone position
+    - Anatomical position
+    - Trendelenburg position
+    - Sims' position
+    correctAnswerIndex: 1
+  - id: gen_mcq_007
+    organ: General
+    mode: 0
+    difficulty: 2
+    questionText: Which plane divides the body into right and left portions?
+    rationale: The sagittal plane divides the body into right and left parts.
+    choices:
+    - Sagittal plane
+    - Frontal plane
+    - Transverse plane
+    - Oblique plane
+    correctAnswerIndex: 0
+  - id: gen_mcq_008
+    organ: General
+    mode: 0
+    difficulty: 2
+    questionText: Which plane divides the body into anterior and posterior portions?
+    rationale: The frontal or coronal plane divides the body into front and back
+      portions.
+    choices:
+    - Sagittal plane
+    - Frontal plane
+    - Transverse plane
+    - Median plane
+    correctAnswerIndex: 1
+  - id: gen_tf_001
+    organ: General
+    mode: 1
+    difficulty: 0
+    questionText: The thoracic cavity contains the heart and lungs.
+    rationale: The thoracic cavity houses both the heart and lungs.
+    choices:
+    - True
+    - False
+    correctAnswerIndex: 0
+  - id: gen_tf_002
+    organ: General
+    mode: 1
+    difficulty: 0
+    questionText: Distal means closer to the point of attachment.
+    rationale: Distal means farther, while proximal means closer.
+    choices:
+    - True
+    - False
+    correctAnswerIndex: 1
+  - id: gen_tf_003
+    organ: General
+    mode: 1
+    difficulty: 1
+    questionText: The anatomical position includes the palms facing forward.
+    rationale: In anatomical position, the body is upright with palms facing forward.
+    choices:
+    - True
+    - False
+    correctAnswerIndex: 0
+  - id: gen_tf_004
+    organ: General
+    mode: 1
+    difficulty: 1
+    questionText: The transverse plane divides the body into right and left sections.
+    rationale: The transverse plane divides the body into upper and lower portions.
+    choices:
+    - True
+    - False
+    correctAnswerIndex: 1
+  - id: gen_case_001
+    organ: General
+    mode: 2
+    difficulty: 1
+    questionText: A nurse documents that pain is located in the right upper quadrant.
+      Which organ is commonly found in that region?
+    rationale: The liver is primarily located in the right upper quadrant.
+    choices:
+    - Liver
+    - Urinary bladder
+    - Sigmoid colon
+    - Appendix
+    correctAnswerIndex: 0
+  - id: gen_case_002
+    organ: General
+    mode: 2
+    difficulty: 2
+    questionText: A nurse explains that an injury is distal to the elbow. What does
+      distal mean in this context?
+    rationale: Distal means farther away from the trunk or point of attachment.
+    choices:
+    - Closer to the trunk
+    - Toward the midline
+    - Farther from the elbow's attachment point
+    - Toward the head
+    correctAnswerIndex: 2

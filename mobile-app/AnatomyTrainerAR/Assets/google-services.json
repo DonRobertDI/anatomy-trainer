@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "410894327283",
+    "project_id": "anatomytrainer-e9bdc",
+    "storage_bucket": "anatomytrainer-e9bdc.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:410894327283:android:aa2f0af13ea78e076f4686",
+        "android_client_info": {
+          "package_name": "com.don.anatomytrainer"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCT6udH5-8QrXr_MTTVg34nwkyoTtuUBCk"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

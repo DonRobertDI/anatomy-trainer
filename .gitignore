@@ -1,0 +1,29 @@
+# =====================================
+# Unity
+# =====================================
+mobile-app/AnatomyTrainerAR/[Ll]ibrary/
+mobile-app/AnatomyTrainerAR/[Tt]emp/
+mobile-app/AnatomyTrainerAR/[Oo]bj/
+mobile-app/AnatomyTrainerAR/[Ll]ogs/
+mobile-app/AnatomyTrainerAR/UserSettings/
+mobile-app/AnatomyTrainerAR/MemoryCaptures/
+
+# =====================================
+# React
+# =====================================
+web/instructor-web/node_modules/
+web/instructor-web/dist/
+
+# =====================================
+# Environment Variables
+# =====================================
+web/instructor-web/.env
+web/instructor-web/.env.local
+web/instructor-web/.env.production
+
+# =====================================
+# VS Code
+# =====================================
+.vscode/
+
+Thumbs.db

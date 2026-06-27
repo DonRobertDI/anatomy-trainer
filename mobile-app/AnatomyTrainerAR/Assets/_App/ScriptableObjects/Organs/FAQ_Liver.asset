@@ -1,0 +1,63 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 12cbbbac66a06ee4396f5d5dd7a7b3fc, type: 3}
+  m_Name: FAQ_Liver
+  m_EditorClassIdentifier: 
+  organId: liver
+  items:
+  - question: What is the main function of the liver?
+    answer: The liver processes nutrients, detoxifies harmful substances, and produces
+      bile for digestion.
+    keywords:
+    - liver function
+    - detox
+    - bile
+    - nutrients
+  - question: What is bile used for?
+    answer: Bile helps break down fats so they can be digested and absorbed.
+    keywords:
+    - bile
+    - fats
+    - digestion
+  - question: How does the liver help with blood?
+    answer: It produces proteins used for blood clotting and helps balance blood
+      chemicals.
+    keywords:
+    - clotting
+    - proteins
+    - blood
+  - question: What does detoxification mean?
+    answer: It means the liver changes harmful substances (like alcohol or drugs)
+      into safer forms that the body can remove.
+    keywords:
+    - detoxification
+    - alcohol
+    - drugs
+    - toxins
+  - question: What are common signs of liver problems?
+    answer: Yellowing of skin or eyes (jaundice), dark urine, pale stool, fatigue,
+      or swelling.
+    keywords:
+    - jaundice
+    - yellow
+    - dark urine
+    - swelling
+    - fatigue
+  - question: What nursing checks relate to liver health?
+    answer: Observe for jaundice, monitor swelling, review medications, and check
+      lab results if available.
+    keywords:
+    - nursing
+    - jaundice
+    - swelling
+    - medications
+    - labs

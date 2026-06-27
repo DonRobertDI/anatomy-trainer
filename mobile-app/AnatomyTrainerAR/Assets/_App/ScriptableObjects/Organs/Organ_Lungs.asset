@@ -1,0 +1,137 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 2fa706fbf5a422843ba292cabb961785, type: 3}
+  m_Name: Organ_Lungs
+  m_EditorClassIdentifier: 
+  _organId: lungs
+  _displayName: Lungs
+  _icon: {fileID: 21300000, guid: 02de355aa3c69214697c21e67d8fc86e, type: 3}
+  _shortDescription: Pair of respiratory organs responsible for gas exchange.
+  _overviewDescription: The lungs are paired organs in the thoracic cavity responsible
+    for gas exchange. They bring oxygen into the body and remove carbon dioxide through
+    ventilation and diffusion in the alveoli.
+  _learningObjectives:
+  - At the end of this lesson, the learner will be able to identify the major structures
+    of the lungs and airways with at least 80% accuracy in a short quiz.
+  - At the end of this lesson, the learner will be able to explain the basic process
+    of ventilation and gas exchange using correct anatomical terms.
+  - At the end of this lesson, the learner will be able to distinguish inhalation
+    from exhalation and relate these processes to normal respiratory function.
+  - At the end of this lesson, the learner will be able to recognize common respiratory
+    assessment findings associated with altered lung function.
+  _keyFunctions:
+  - Facilitates oxygen intake
+  - Removes carbon dioxide from the body
+  - Supports acid-base balance through respiration
+  - Works with the diaphragm and chest wall during breathing
+  _anatomyInfo: The lungs are divided into lobes and connected to the trachea through
+    the bronchi. The smaller bronchioles end in alveoli, where gas exchange occurs.
+  _nursingNotes: Assess respiratory rate, depth, breath sounds, oxygen saturation,
+    and signs of respiratory distress.
+  _organPrefab: {fileID: 4158947922122002940, guid: b5737535aa45901409d795d97b034244, type: 3}
+  _dissectedPrefab: {fileID: 2471468455789399918, guid: 4972fe87a6b86384e81b37cd455571e0, type: 3}
+  _localPosition: {x: 0, y: 0, z: 0}
+  _localEulerAngles: {x: 0, y: 0, z: 0}
+  _localScale: {x: 1, y: 1, z: 1}
+  _minScaleMultiplier: 0.5
+  _maxScaleMultiplier: 3
+  _defaultScaleMultiplier: 1
+  _data:
+    anatomyBlocks:
+    - heading: Major Structures
+      body: The respiratory tract includes the trachea, bronchi, bronchioles, and
+        alveoli. The right lung has three lobes, while the left lung has two lobes.
+      tags: []
+    - heading: Alveoli
+      body: Alveoli are tiny air sacs where oxygen diffuses into the blood and carbon
+        dioxide diffuses out.
+      tags: []
+    - heading: Pleura
+      body: The lungs are surrounded by a double-layered membrane called the pleura,
+        which reduces friction during breathing.
+      tags: []
+    physiologyBlocks:
+    - heading: Ventilation
+      body: Ventilation is the movement of air into and out of the lungs during inhalation
+        and exhalation.
+      tags: []
+    - heading: Gas Exchange
+      body: Gas exchange occurs in the alveoli where oxygen enters the capillaries
+        and carbon dioxide leaves the blood.
+      tags: []
+    - heading: Role of the Diaphragm
+      body: The diaphragm contracts during inhalation, increasing thoracic volume
+        and helping air move into the lungs.
+      tags: []
+    anatomyInfo:
+    - heading: Major Structures
+      body: The respiratory tract includes the trachea, bronchi, bronchioles, and
+        alveoli. The right lung has three lobes, while the left lung has two lobes.
+      tags: []
+    - heading: Alveoli
+      body: Alveoli are tiny air sacs where oxygen diffuses into the blood and carbon
+        dioxide diffuses out.
+      tags: []
+    - heading: Pleura
+      body: The lungs are surrounded by a double-layered membrane called the pleura,
+        which reduces friction during breathing.
+      tags: []
+    nursingAssessment:
+    - Assess respiratory rate and pattern
+    - Observe chest expansion and work of breathing
+    - Monitor oxygen saturation
+    - Auscultate breath sounds
+    nursingInterventions:
+    - Position the patient to ease breathing
+    - Encourage deep breathing and coughing exercises
+    - Administer oxygen as prescribed
+    - Monitor for worsening respiratory distress
+    nursingNotes:
+    - Note abnormal breath sounds such as wheezes or crackles
+    - Watch for cyanosis and reduced oxygen saturation
+    nursingRedFlags:
+    - Severe shortness of breath
+    - Cyanosis
+    - Low oxygen saturation
+    - Use of accessory muscles
+    - Absent or diminished breath sounds
+    commonDisordersBlocks:
+    - heading: Asthma
+      body: Asthma is a chronic inflammatory disorder of the airways characterized
+        by bronchoconstriction, wheezing, coughing, and shortness of breath.
+      tags: []
+    - heading: Pneumonia
+      body: Pneumonia is an infection of the lung tissue that causes inflammation
+        of the alveoli, which may fill with fluid or pus and impair gas exchange.
+      tags: []
+    - heading: Chronic Obstructive Pulmonary Disease
+      body: COPD is a progressive respiratory disease that limits airflow and commonly
+        includes emphysema and chronic bronchitis.
+      tags: []
+    glossary:
+    - term: Alveoli
+      definition: Tiny air sacs in the lungs where gas exchange takes place.
+    - term: Bronchi
+      definition: The two main branches of the trachea that lead into the lungs.
+    - term: Pleura
+      definition: The double-layered membrane surrounding the lungs.
+    - term: Ventilation
+      definition: The movement of air into and out of the lungs.
+    - term: Respiration
+      definition: The process of gas exchange involving oxygen intake and carbon
+        dioxide removal.
+    referencesApa:
+    - Tortora, G. J., & Derrickson, B. (2017). Principles of anatomy and physiology.
+      Wiley.
+    - Marieb, E. N., & Hoehn, K. (2019). Human anatomy & physiology. Pearson.
+    - Lewis, S. L., Bucher, L., Heitkemper, M. M., Harding, M., Kwong, J., & Roberts,
+      D. (2020). Medical-surgical nursing. Elsevier.

@@ -1,0 +1,136 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 2fa706fbf5a422843ba292cabb961785, type: 3}
+  m_Name: Organ_Intestine
+  m_EditorClassIdentifier: 
+  _organId: intestine
+  _displayName: Intestine
+  _icon: {fileID: 21300000, guid: 636cc94d038cd9f4da778eabdb24411b, type: 3}
+  _shortDescription: Digestive organ responsible for absorption and waste formation.
+  _overviewDescription: The intestines are long tubular digestive organs that continue
+    digestion, absorb nutrients and water, and form and eliminate waste.
+  _learningObjectives:
+  - At the end of this lesson, the learner will be able to identify the main parts
+    of the small and large intestines with at least 80% accuracy in a short quiz.
+  - At the end of this lesson, the learner will be able to explain the role of the
+    intestines in digestion, absorption, and waste formation using correct terms.
+  - At the end of this lesson, the learner will be able to distinguish the functions
+    of the small intestine from those of the large intestine.
+  - At the end of this lesson, the learner will be able to recognize common clinical
+    signs associated with altered intestinal function.
+  _keyFunctions:
+  - Completes digestion
+  - Absorbs nutrients
+  - Absorbs water
+  - Forms and eliminates feces
+  _anatomyInfo: The small intestine consists of the duodenum, jejunum, and ileum,
+    while the large intestine includes the colon, rectum, and anal canal.
+  _nursingNotes: Assess bowel habits, abdominal pain, stool characteristics, hydration,
+    and signs of obstruction or inflammation.
+  _organPrefab: {fileID: 4158947922122002940, guid: d392f5077cabfe14a894be31434a100d, type: 3}
+  _dissectedPrefab: {fileID: 6339542682330236991, guid: 388d22a8c02d055488d62db6c459fbef, type: 3}
+  _localPosition: {x: 0, y: 0, z: 0}
+  _localEulerAngles: {x: 0, y: 0, z: 0}
+  _localScale: {x: 1, y: 1, z: 1}
+  _minScaleMultiplier: 0.5
+  _maxScaleMultiplier: 3
+  _defaultScaleMultiplier: 1
+  _data:
+    anatomyBlocks:
+    - heading: Small Intestine
+      body: The small intestine includes the duodenum, jejunum, and ileum and is
+        the main site of nutrient absorption.
+      tags: []
+    - heading: Large Intestine
+      body: The large intestine absorbs water and forms feces before elimination.
+      tags: []
+    - heading: Surface Area
+      body: Structures such as villi increase surface area in the small intestine
+        to improve absorption.
+      tags: []
+    physiologyBlocks:
+    - heading: Digestion and Absorption
+      body: The intestines continue digestion and absorb nutrients, water, and electrolytes.
+      tags: []
+    - heading: Peristalsis
+      body: Peristalsis moves intestinal contents forward through the digestive tract.
+      tags: []
+    - heading: Waste Formation
+      body: The large intestine compacts waste and prepares it for elimination.
+      tags: []
+    anatomyInfo:
+    - heading: Small Intestine
+      body: The small intestine includes the duodenum, jejunum, and ileum and is
+        the main site of nutrient absorption.
+      tags: []
+    - heading: Large Intestine
+      body: The large intestine absorbs water and forms feces before elimination.
+      tags: []
+    - heading: Surface Area
+      body: Structures such as villi increase surface area in the small intestine
+        to improve absorption.
+      tags: []
+    nursingAssessment:
+    - Assess bowel movement pattern
+    - Observe for abdominal distention
+    - Monitor stool consistency and frequency
+    - Assess for pain, nausea, and dehydration
+    nursingInterventions:
+    - Promote hydration and balanced nutrition
+    - Monitor bowel elimination
+    - Encourage mobility when appropriate
+    - Report signs of obstruction or severe bleeding promptly
+    nursingNotes:
+    - Intestinal disorders may affect hydration and nutrition
+    - Changes in bowel pattern should be evaluated carefully
+    nursingRedFlags:
+    - Severe abdominal pain
+    - Persistent diarrhea
+    - Constipation with distention
+    - Blood in stool
+    - Signs of bowel obstruction
+    commonDisordersBlocks:
+    - heading: Diarrhea
+      body: Diarrhea is the frequent passage of loose or watery stools and may result
+        from infection, inflammation, food intolerance, or other gastrointestinal
+        conditions.
+      tags: []
+    - heading: Constipation
+      body: Constipation is difficulty passing stool or infrequent bowel movements,
+        often associated with low fiber intake, dehydration, or decreased intestinal
+        motility.
+      tags: []
+    - heading: Inflammatory Bowel Disease
+      body: Inflammatory bowel disease includes chronic inflammatory conditions such
+        as Crohn's disease and ulcerative colitis, which affect the intestines and
+        impair normal digestion and absorption.
+      tags: []
+    glossary:
+    - term: Villi
+      definition: Finger-like projections in the small intestine that increase surface
+        area for absorption.
+    - term: Absorption
+      definition: The movement of nutrients from digested food into the bloodstream.
+    - term: Peristalsis
+      definition: Coordinated muscular contractions that move intestinal contents
+        forward.
+    - term: Colon
+      definition: The major part of the large intestine responsible for water absorption
+        and stool formation.
+    - term: Defecation
+      definition: The process of eliminating feces from the body.
+    referencesApa:
+    - Tortora, G. J., & Derrickson, B. (2017). Principles of anatomy and physiology.
+      Wiley.
+    - Marieb, E. N., & Hoehn, K. (2019). Human anatomy & physiology. Pearson.
+    - Lewis, S. L., Bucher, L., Heitkemper, M. M., Harding, M., Kwong, J., & Roberts,
+      D. (2020). Medical-surgical nursing. Elsevier.

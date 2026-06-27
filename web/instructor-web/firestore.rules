@@ -1,0 +1,64 @@
+rules_version = '2';
+service cloud.firestore {
+  match /databases/{database}/documents {
+    // Helper functions
+    function isAuthenticated() {
+      return request.auth != null;
+    }
+    
+    function getUserData() {
+      return get(/databases/$(database)/documents/users/$(request.auth.uid)).data;
+    }
+    
+    function isInstructor() {
+      return isAuthenticated() && getUserData().role == 'instructor';
+    }
+    
+    function isOwner(userId) {
+      return isAuthenticated() && request.auth.uid == userId;
+    }
+
+    function isAdmin() {
+      return isAuthenticated() &&
+        (get(/databases/$(database)/documents/users/$(request.auth.uid)).data.role == 'admin' ||
+          (request.auth.token.email == "05xbellex05@gmail.com" && request.auth.token.email_verified == true));
+    }
+
+    // User profiles
+    match /users/{userId} {
+      allow read: if isAuthenticated();
+      allow write: if isOwner(userId) || isAdmin();
+    }
+
+    // Classes
+    match /classes/{classId} {
+      allow read: if isAuthenticated();
+      allow create, update, delete: if isInstructor() && (request.resource.data.instructorId == request.auth.uid || resource.data.instructorId == request.auth.uid);
+    }
+
+    // Quizzes
+    match /classes/{classId}/quizzes/{quizId} {
+      allow read: if isAuthenticated();
+      allow create, update, delete: if isInstructor();
+      
+      match /questions/{questionId} {
+        allow read: if isAuthenticated();
+        allow create, update, delete: if isInstructor();
+      }
+    }
+
+    // Submissions
+    match /submissions/{submissionId} {
+      allow read: if isAuthenticated() && (isInstructor() || resource.data.studentId == request.auth.uid);
+      allow create: if isAuthenticated(); // Students create submissions
+      allow update: if isInstructor(); // Instructors grade submissions
+    }
+
+    // Enrollments
+    match /enrollments/{enrollmentId} {
+      allow read: if isAuthenticated();
+      allow create: if isAuthenticated(); // Students join via code
+      allow delete: if isInstructor() || (isAuthenticated() && resource.data.studentId == request.auth.uid);
+    }
+  }
+}

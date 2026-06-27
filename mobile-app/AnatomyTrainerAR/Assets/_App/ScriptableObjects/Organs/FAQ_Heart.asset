@@ -1,0 +1,67 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 12cbbbac66a06ee4396f5d5dd7a7b3fc, type: 3}
+  m_Name: FAQ_Heart
+  m_EditorClassIdentifier: 
+  organId: heart
+  items:
+  - question: What is the main function of the heart?
+    answer: The heart pumps blood to deliver oxygen and nutrients to the body and
+      bring waste back for removal.
+    keywords:
+    - oxygen
+    - circulation
+    - function
+    - blood
+    - pump
+  - question: What are the chambers of the heart?
+    answer: 'The heart has four chambers: right atrium, right ventricle, left atrium,
+      and left ventricle.'
+    keywords:
+    - four
+    - ventricle
+    - atrium
+    - chambers
+  - question: What is the difference between arteries and veins?
+    answer: Arteries carry blood away from the heart, while veins carry blood back
+      to the heart.
+    keywords:
+    - blood vessels
+    - back
+    - away
+    - veins
+    - arteries
+  - question: What is the difference between arteries and veins?
+    answer: Heart rate is how many times your heart beats per minute (bpm).
+    keywords:
+    - pulse
+    - beats
+    - bpm
+    - heart rate
+  - question: What is blood pressure?
+    answer: Blood pressure is the force of blood pushing against artery walls as
+      the heart pumps.
+    keywords:
+    - force
+    - arteries
+    - BP
+    - blood pressure
+  - question: What are common nursing checks for the heart?
+    answer: Monitor pulse, blood pressure, chest pain, breathing, skin color, and
+      oxygen saturation if needed.
+    keywords:
+    - oxygen
+    - chest pain
+    - BP
+    - pulse
+    - monitor
+    - nursing

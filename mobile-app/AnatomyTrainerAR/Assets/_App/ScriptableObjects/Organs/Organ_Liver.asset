@@ -1,0 +1,140 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 2fa706fbf5a422843ba292cabb961785, type: 3}
+  m_Name: Organ_Liver
+  m_EditorClassIdentifier: 
+  _organId: liver
+  _displayName: Liver
+  _icon: {fileID: 21300000, guid: 88235a426b0bb4b4a9c18f0eab0f7878, type: 3}
+  _shortDescription: Large organ involved in metabolism, detoxification, and bile
+    production.
+  _overviewDescription: The liver is a large glandular organ that performs many essential
+    functions, including metabolism of nutrients, detoxification of harmful substances,
+    bile production, and storage of glycogen and vitamins.
+  _learningObjectives:
+  - At the end of this lesson, the learner will be able to identify the major functions
+    of the liver with at least 80% accuracy in a short quiz.
+  - At the end of this lesson, the learner will be able to explain the role of the
+    liver in metabolism, detoxification, and bile production using correct terminology.
+  - At the end of this lesson, the learner will be able to relate liver dysfunction
+    to common clinical manifestations such as jaundice and edema.
+  - At the end of this lesson, the learner will be able to recognize priority nursing
+    observations related to impaired liver function.
+  _keyFunctions:
+  - Metabolizes nutrients
+  - Detoxifies harmful substances
+  - Produces bile for fat digestion
+  - Stores glycogen, vitamins, and minerals
+  _anatomyInfo: The liver is located in the right upper quadrant of the abdomen and
+    is supplied by the hepatic artery and portal vein.
+  _nursingNotes: Assess jaundice, abdominal distention, nutrition, bleeding tendency,
+    and mental status changes.
+  _organPrefab: {fileID: 4158947922122002940, guid: 519c7479fedd47244b1e635b798383db, type: 3}
+  _dissectedPrefab: {fileID: 4188733878982618477, guid: 2f65b73807c4b6a45a9e4a210b2b7fd4, type: 3}
+  _localPosition: {x: 0, y: 0, z: 0}
+  _localEulerAngles: {x: 0, y: 0, z: 0}
+  _localScale: {x: 1, y: 1, z: 1}
+  _minScaleMultiplier: 0.5
+  _maxScaleMultiplier: 3
+  _defaultScaleMultiplier: 1
+  _data:
+    anatomyBlocks:
+    - heading: Location and Structure
+      body: The liver is located in the right upper quadrant of the abdomen. It is
+        one of the largest organs in the body.
+      tags: []
+    - heading: Blood Supply
+      body: The liver receives oxygenated blood from the hepatic artery and nutrient-rich
+        blood from the portal vein.
+      tags: []
+    - heading: Bile Flow
+      body: The liver produces bile, which is transported through bile ducts to aid
+        digestion.
+      tags: []
+    physiologyBlocks:
+    - heading: Metabolism
+      body: The liver processes carbohydrates, proteins, and fats and helps regulate
+        nutrient levels in the blood.
+      tags: []
+    - heading: Detoxification
+      body: The liver helps break down and remove toxins, drugs, and metabolic waste
+        products.
+      tags: []
+    - heading: Bile Production
+      body: Bile produced by the liver helps emulsify fats and supports digestion
+        in the small intestine.
+      tags: []
+    anatomyInfo:
+    - heading: Location and Structure
+      body: The liver is located in the right upper quadrant of the abdomen. It is
+        one of the largest organs in the body.
+      tags: []
+    - heading: Blood Supply
+      body: The liver receives oxygenated blood from the hepatic artery and nutrient-rich
+        blood from the portal vein.
+      tags: []
+    - heading: Bile Flow
+      body: The liver produces bile, which is transported through bile ducts to aid
+        digestion.
+      tags: []
+    nursingAssessment:
+    - Assess for jaundice and abdominal swelling
+    - Monitor nutritional status
+    - Observe for bleeding tendencies
+    - Assess mental status for signs of hepatic encephalopathy
+    nursingInterventions:
+    - Promote adequate nutrition as tolerated
+    - Monitor laboratory values related to liver function
+    - Observe for worsening jaundice or ascites
+    - Educate about avoiding hepatotoxic substances
+    nursingNotes:
+    - Liver dysfunction may affect clotting, metabolism, and mental status
+    - Careful observation is needed for fluid retention and jaundice
+    nursingRedFlags:
+    - Jaundice
+    - Ascites
+    - Bleeding
+    - Confusion
+    - Severe right upper quadrant pain
+    commonDisordersBlocks:
+    - heading: Hepatitis
+      body: Hepatitis is inflammation of the liver caused by viral infection, alcohol
+        use, toxins, or autoimmune disease.
+      tags: []
+    - heading: Cirrhosis
+      body: Cirrhosis is the progressive scarring of liver tissue that interferes
+        with blood flow and normal liver function.
+      tags: []
+    - heading: Fatty Liver Disease
+      body: Fatty liver disease occurs when excess fat accumulates in liver cells
+        and may be associated with obesity, diabetes, or alcohol use.
+      tags: []
+    glossary:
+    - term: Hepatocyte
+      definition: The main functional cell of the liver.
+    - term: Bile
+      definition: A digestive fluid produced by the liver that helps break down fats.
+    - term: Portal Vein
+      definition: A vein that carries nutrient-rich blood from the digestive organs
+        to the liver.
+    - term: Detoxification
+      definition: The process by which the liver neutralizes and removes harmful
+        substances.
+    - term: Cirrhosis
+      definition: Permanent scarring of the liver that reduces its ability to function
+        properly.
+    referencesApa:
+    - Tortora, G. J., & Derrickson, B. (2017). Principles of anatomy and physiology.
+      Wiley.
+    - Marieb, E. N., & Hoehn, K. (2019). Human anatomy & physiology. Pearson.
+    - Lewis, S. L., Bucher, L., Heitkemper, M. M., Harding, M., Kwong, J., & Roberts,
+      D. (2020). Medical-surgical nursing. Elsevier.
