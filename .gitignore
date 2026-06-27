@@ -1,29 +1,91 @@
 # =====================================
 # Unity
 # =====================================
-mobile-app/AnatomyTrainerAR/[Ll]ibrary/
-mobile-app/AnatomyTrainerAR/[Tt]emp/
-mobile-app/AnatomyTrainerAR/[Oo]bj/
-mobile-app/AnatomyTrainerAR/[Ll]ogs/
-mobile-app/AnatomyTrainerAR/UserSettings/
-mobile-app/AnatomyTrainerAR/MemoryCaptures/
+[Ll]ibrary/
+[Tt]emp/
+[Oo]bj/
+[Bb]uild/
+[Bb]uilds/
+[Ll]ogs/
+UserSettings/
+MemoryCaptures/
+Assets/XR/Temp/
+
+# Unity generated files
+.vs/
+.utmp/
+*.csproj
+*.sln
+*.user
+*.suo
+*.pidb
+*.booproj
+*.svd
+*.pdb
+*.mdb
+*.opendb
+*.VC.db
+
+# Unity build outputs
+*.apk
+*.aab
+*.unitypackage
 
 # =====================================
-# React
+# React / Node.js
 # =====================================
-web/instructor-web/node_modules/
-web/instructor-web/dist/
+node_modules/
+dist/
+build/
+coverage/
 
 # =====================================
 # Environment Variables
 # =====================================
-web/instructor-web/.env
-web/instructor-web/.env.local
-web/instructor-web/.env.production
+.env
+.env.*
+!.env.example
 
 # =====================================
-# VS Code
+# Firebase
+# =====================================
+.firebase/
+firebase-debug.log
+
+# =====================================
+# Visual Studio Code
 # =====================================
 .vscode/
 
+# =====================================
+# Operating System
+# =====================================
 Thumbs.db
+.DS_Store
+
+# =====================================
+# Logs
+# =====================================
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# =====================================
+# Android / Gradle
+# =====================================
+.gradle/
+.gradle-cache/
+local.properties
+captures/
+*.keystore
+*.jks
+
+# =====================================
+# Miscellaneous
+# =====================================
+*.tmp
+*.cache
+*.bak
+*.orig
